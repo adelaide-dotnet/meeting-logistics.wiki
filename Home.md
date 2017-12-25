@@ -9,3 +9,15 @@ Welcome to the meeting-logistics wiki!
 * [[UniSA City West BH3-11]]
 
 # Meeting outline
+
+Time | Action
+-----|-------
+5.00pm | (or earlier) Arrive and set up room. Put up direction signs if appropriate. 
+5.30pm | Welcome. Introduce yourself, coming events
+5.40pm | What's New
+6.00pm | Introduce guest speaker. Presentation begins
+7.00pm | Presentation ends
+7.05pm | Pizza/food 
+7.20pm | Prize draws
+7.30pm | (Optional) Second presentation begins
+8.30pm | (Optional) Second presentation ends
