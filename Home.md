@@ -4,9 +4,8 @@ Welcome to the meeting-logistics wiki!
 
 # Venues
 
-* Marcellinas
-* Microsoft Adelaide
-* UniSA City West
-** Room BH3-11
+* [[Marcellina]]
+* [[Microsoft Adelaide]]
+* [[UniSA City West BH3-11]]
 
 # Meeting outline
