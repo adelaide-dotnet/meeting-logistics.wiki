@@ -2,11 +2,10 @@ Welcome to the meeting-logistics wiki!
 
 # Pre-meeting
 
-# Venues
+## Day before
 
-* [[Marcellina]]
-* [[Microsoft Adelaide]]
-* [[UniSA City West BH3-11]]
+* Buy paper plates, plastic cups, and bottled water/soft drinks
+* Put drinks in fridge to cool overnight
 
 # Meeting outline
 
@@ -21,3 +20,9 @@ Time | Action
 7.20pm | Prize draws
 7.30pm | (Optional) Second presentation begins
 8.30pm | (Optional) Second presentation ends
+
+# Venues
+
+* [[Marcellina]]
+* [[Microsoft Adelaide]]
+* [[UniSA City West BH3-11]]
