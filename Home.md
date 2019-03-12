@@ -1,4 +1,4 @@
-Welcome to the meeting-logistics wiki!
+Welcome to the Adelaide .NET User Group meeting logistics wiki!
 
 # Pre-meeting
 
