@@ -1,6 +1,6 @@
 Past and planned speakers
 
-| Date | Topic | Speaker | Location |
+| &nbsp;&nbsp;Date&nbsp;&nbsp; | Topic | Speaker | Location |
 | ---- | ----- | ------- | -------- |
 Dec 2019 |  |  | BH3-11
 Nov 2019 |  |  | BH3-11
@@ -30,8 +30,8 @@ Nov 2017 | ReactiveUI | Geoffrey Huntley |
 July 2017 | Lightning Talks? | Various | 
 June 2017 | Xamarin | Sean Rodda | 
 May 2017 | Architecture | David Rogers | 
-Apr 2017 | IoT, 2017 Launch | Jack Ni, Paul Usher | 
-Mar 2017 | Load testing, Hololens | Ben Laan, Bronwen Zande | 
+Apr 2017 | IoT<br> 2017 Launch | Jack Ni<br> Paul Usher | 
+Mar 2017 | Load testing<br> Hololens | Ben Laan<br> Bronwen Zande | 
 Feb 2017 | C# 7 | Jon Skeet | 
 Jan 2017 | OzCode | Helper | 
 Jan 2016 | IntelliTest and other unit testing tools | David Gardiner |
@@ -52,7 +52,7 @@ June 2013 | Building a Windows Phone game with XAML and C# | Andrew Coates |
 May 2013 | Will my Windows 7 and earlier code run on Windows 8  | Nick Hodge | 
 April 2013 | No meeting |  | 
 March 2013 | HTML5, CSS3 and friends  | Alex Mackey | 
-Feb 2013 | F# 3.0 Features for DB and Web Service Interfaces / Windows Q&A | Stephen Hosking / Pete Calvert |
+Feb 2013 | F# 3.0 Features for DB and Web Service Interfaces<br> Windows Q&A | Stephen Hosking<br> Pete Calvert |
 Jan 2013 | No meeting |  | 
 Dec 2012 | No meeting |  | 
 Nov 2012 | A Modern Architecture Review (part 2) | Adam Cogan | 
@@ -60,7 +60,7 @@ Oct 2012 | A Modern Architecture Review – using the new Code Review tools | Ad
 Sep 2012 | IT project challenges | Sonya Weiser | 
 Aug 2012 | No meeting |  | 
 July 2012 | No meeting |  | 
-June 2012 | Real World Lightswitch <br> Programming the Mobile Web with ASP.NET MVC 4 | Jeremy Huppatz / Stephen Hosking | 
+June 2012 | Real World Lightswitch <br> Programming the Mobile Web with ASP.NET MVC 4 | Jeremy Huppatz<br> Stephen Hosking | 
 May 2012 | Challenges with Microsoft Infrastructure Applications | Chris Clarkson | 
 Mar 2012 | IronPython for Silverlight/Windows Phone | Andy Lee | 
 Feb 2012 | Web page optimisation | Karl Thomas | 
@@ -68,7 +68,7 @@ Jan 2012 | Start building on Windows 8<br> Skills Framework for the Information 
 Dec 2012 | 'Future of ADNUG' | n/a | 
 Nov 2012 | No meeting |  | 
 Oct 2012 | OData Protocol and WCF Data Services<br> What’s new in Visual Studio ALM vNext & //Build Conference Recap | Morris Bahrami<br> Anthony Borton |
-Sep 2012 | Agile testing / Googlish Things you should know | Sharon Picken / Peter Cornish |
-Aug 2012 | Jquery and ASP.NET / Biztalk and the cloud | Simon Holman / Bill Chesnut | 
+Sep 2012 | Agile testing<br> Googlish Things you should know | Sharon Picken<br> Peter Cornish |
+Aug 2012 | JQuery and ASP.NET<br> Biztalk and the cloud | Simon Holman<br> Bill Chesnut | 
 Jul 2012 | DDD Adelaide |  | 
 Jun 2012 | Developing for the Windows Azure Platform | Simon Holman | 
