@@ -1,15 +1,17 @@
-Past and planned speakers
+Past and planned speakers.
+
+Unless otherwise mentioned, meetings start at 5.30pm, with first speaker at 6pm.
 
 | &nbsp;&nbsp;Date&nbsp;&nbsp; | Topic | Speaker | Location |
-| ---- | ----- | ------- | -------- |
-Dec 2019 |  |  | BH3-11
-Nov 2019 |  |  | BH3-11
-Oct 2019 |  |  | BH3-12 (after 5.30)
-Sep 2019 |  |  | BH3-12 (after 5.30)
-Aug 2019 |  |  | BH3-12 (after 5.30)
-Jul 2019 |  |  | BH3-11
-Jun 2019 | Unity with Cognitive Services | Scott Cabot | BH3-11
-May 2019 | VS2019 Launch | David Gardiner and  | BH3-12 HH4-08
+| ----: | ----- | ------- | -------- |
+11‑Dec‑2019 |  |  | BH3‑11
+13‑Nov‑2019 |  |  | BH3‑11
+9‑Oct‑2019 |  |  | BH3‑12<br>(free after 5.30pm)
+11‑Sep‑2019 |  |  | BH3‑12<br>(free after 5.30pm)
+14‑Aug‑2019 |  |  | BH3‑12<br>(free after 5.30pm)
+10‑Jul‑2019 |  |  | BH3‑11
+12‑Jun‑2019 | Unity with Cognitive Services | Scott Cabot | BH3‑11
+May 2019 | VS2019 Launch | David Gardiner and Andrew Best  | HH4-08
 Apr 2019 | Azure DevOps CI + Docker<br> Blazor | Jack Ni<br> Ben Laan | BH3-12
 Mar 2019 | DevSecOps<br> Uno | Jakob Pennington<br> David Oliver | BH3-12
 Feb 2019 | ASP.NET Core + TS + Razor | Dan Harris | BH3-11
@@ -22,7 +24,7 @@ July 2018 | Octopus Deploy | Andrew Katsivas | GK2.12
 June 2018 | Docker (part 2) | Jack Ni | GK2.12
 May 2018 | F#<br>Blockchain for Mobile | Stephen Hosking<br>Michael  | LB2.17
 Apr 2018 |  | Jim & Darren | BH3-11
-March 2018 | ASP.NET Core / Docker / EF Core | Jack Ni | H6-12
+Mar 2018 | ASP.NET Core / Docker / EF Core | Jack Ni | H6-12
 Feb 2018 |  | Peter Griffith & Me | 
 Jan 2018 | Azure Functions | Sam Fernando | 
 Dec 2017 | .NET Hardware |  | 
