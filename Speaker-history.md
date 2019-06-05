@@ -1,0 +1,74 @@
+Past and planned speakers
+
+| Date | Topic | Speaker | Location |
+| ---- | ----- | ------- | -------- |
+Dec 2019 |  |  | BH3-11
+Nov 2019 |  |  | BH3-11
+Oct 2019 |  |  | BH3-12 (after 5.30)
+Sep 2019 |  |  | BH3-12 (after 5.30)
+Aug 2019 |  |  | BH3-12 (after 5.30)
+Jul 2019 |  |  | BH3-11
+Jun 2019 | Unity with Cognitive Services | Scott Cabot | BH3-11
+May 2019 | VS2019 Launch | David Gardiner and  | BH3-12 HH4-08
+Apr 2019 | Azure DevOps CI + Docker<br> Blazor | Jack Ni<br> Ben Laan | BH3-12
+Mar 2019 | DevSecOps<br> Uno | Jakob Pennington<br> David Oliver | BH3-12
+Feb 2019 | ASP.NET Core + TS + Razor | Dan Harris | BH3-11
+Dec 2018 | VSTS | Anthony Borton | BH3-11
+Nov 2018 | Kayes? |  | BH3-11
+Oct 2018 | C# 8 | Jon Skeet | BH3-11
+Sep 2018 | Feature flagging | Sam | BH3-11
+Aug 2018 | VS Productivity for .NET | David Kean | BH3-11
+July 2018 | Octopus Deploy | Andrew Katsivas | GK2.12
+June 2018 | Docker (part 2) | Jack Ni | GK2.12
+May 2018 | F#<br>Blockchain for Mobile | Stephen Hosking<br>Michael  | LB2.17
+Apr 2018 |  | Jim & Darren | BH3-11
+March 2018 | ASP.NET Core / Docker / EF Core | Jack Ni | H6-12
+Feb 2018 |  | Peter Griffith & Me | 
+Jan 2018 | Azure Functions | Sam Fernando | 
+Dec 2017 | .NET Hardware |  | 
+Nov 2017 | ReactiveUI | Geoffrey Huntley | 
+July 2017 | Lightning Talks? | Various | 
+June 2017 | Xamarin | Sean Rodda | 
+May 2017 | Architecture | David Rogers | 
+Apr 2017 | IoT, 2017 Launch | Jack Ni, Paul Usher | 
+Mar 2017 | Load testing, Hololens | Ben Laan, Bronwen Zande | 
+Feb 2017 | C# 7 | Jon Skeet | 
+Jan 2017 | OzCode | Helper | 
+Jan 2016 | IntelliTest and other unit testing tools | David Gardiner |
+July 2014 | PowerShell for Developers | David Gardiner | 
+June 2014 | Kinect | Charlie Mun | 
+May 2014 | Code sharing between Win8, WP8 and Azure | Nick Hodge | 
+April 2014 | WebEx | Cisco | 
+March 2014 | Application Insights | Anthony Borton | 
+Feb 2014 | Greenfield and Brownfield apps | Jeremy Huppatz | 
+Jan 2014 | Windows Phone 8 (part 2) | Charlie Mun | 
+Dec 2013 | Windows Phone 8 (part 1) | Charlie Mun | 
+Nov 2013 | Lean Software Development | Ben Mackie | 
+Oct 2013 | No meeting |  | 
+Sep 2013 | RavenDB and NoSQL | Paul Stovell | 
+Aug 2013 | Fewer Cursors Since SQL Server 2012 Came Along  | Rob Farley | 
+July 2013 | Intro to NFC | Charlie Mun | 
+June 2013 | Building a Windows Phone game with XAML and C# | Andrew Coates | 
+May 2013 | Will my Windows 7 and earlier code run on Windows 8  | Nick Hodge | 
+April 2013 | No meeting |  | 
+March 2013 | HTML5, CSS3 and friends  | Alex Mackey | 
+Feb 2013 | F# 3.0 Features for DB and Web Service Interfaces / Windows Q&A | Stephen Hosking / Pete Calvert |
+Jan 2013 | No meeting |  | 
+Dec 2012 | No meeting |  | 
+Nov 2012 | A Modern Architecture Review (part 2) | Adam Cogan | 
+Oct 2012 | A Modern Architecture Review – using the new Code Review tools | Adam Cogan | 
+Sep 2012 | IT project challenges | Sonya Weiser | 
+Aug 2012 | No meeting |  | 
+July 2012 | No meeting |  | 
+June 2012 | Real World Lightswitch <br> Programming the Mobile Web with ASP.NET MVC 4 | Jeremy Huppatz / Stephen Hosking | 
+May 2012 | Challenges with Microsoft Infrastructure Applications | Chris Clarkson | 
+Mar 2012 | IronPython for Silverlight/Windows Phone | Andy Lee | 
+Feb 2012 | Web page optimisation | Karl Thomas | 
+Jan 2012 | Start building on Windows 8<br> Skills Framework for the Information Age (ACS) | Jensen Harris (pre-recorded)<br> David Lindley |
+Dec 2012 | 'Future of ADNUG' | n/a | 
+Nov 2012 | No meeting |  | 
+Oct 2012 | OData Protocol and WCF Data Services<br> What’s new in Visual Studio ALM vNext & //Build Conference Recap | Morris Bahrami<br> Anthony Borton |
+Sep 2012 | Agile testing / Googlish Things you should know | Sharon Picken / Peter Cornish |
+Aug 2012 | Jquery and ASP.NET / Biztalk and the cloud | Simon Holman / Bill Chesnut | 
+Jul 2012 | DDD Adelaide |  | 
+Jun 2012 | Developing for the Windows Azure Platform | Simon Holman | 
