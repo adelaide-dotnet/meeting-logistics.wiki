@@ -16,7 +16,7 @@ Apr 2019 | Azure DevOps CI + Docker<br> Blazor | Jack Ni<br> Ben Laan | BH3-12
 Mar 2019 | DevSecOps<br> Uno | Jakob Pennington<br> David Oliver | BH3-12
 Feb 2019 | ASP.NET Core + TS + Razor | Dan Harris | BH3-11
 Dec 2018 | VSTS | Anthony Borton | BH3-11
-Nov 2018 | Kayes? |  | BH3-11
+Nov 2018 | Migrating from AngularJS and ASP.NET MVC3 to Angular6 | Kayes Islam | BH3-11
 Oct 2018 | C# 8 | Jon Skeet | BH3-11
 Sep 2018 | Feature flagging | Sam Fernando | BH3-11
 Aug 2018 | VS Productivity for .NET | David Kean | BH3-11
