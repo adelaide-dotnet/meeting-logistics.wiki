@@ -1,5 +1,6 @@
 Welcome to the Adelaide .NET User Group meeting logistics wiki!
 
+[Speaker history](Speaker-history)
 # Pre-meeting
 
 ## Day before
