@@ -1,6 +1,6 @@
 Past and planned speakers.
 
-Unless otherwise mentioned, meetings start at 5.30pm, with first speaker at 6pm.
+Unless otherwise mentioned, meetings are 2nd Wednesday of the month, start at 5.30pm, with first speaker at 6pm.
 
 | &nbsp;&nbsp;Date&nbsp;&nbsp; | Topic | Speaker | Location |
 | ----: | ----- | ------- | -------- |
