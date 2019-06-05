@@ -18,7 +18,7 @@ Feb 2019 | ASP.NET Core + TS + Razor | Dan Harris | BH3-11
 Dec 2018 | VSTS | Anthony Borton | BH3-11
 Nov 2018 | Kayes? |  | BH3-11
 Oct 2018 | C# 8 | Jon Skeet | BH3-11
-Sep 2018 | Feature flagging | Sam | BH3-11
+Sep 2018 | Feature flagging | Sam Fernando | BH3-11
 Aug 2018 | VS Productivity for .NET | David Kean | BH3-11
 July 2018 | Octopus Deploy | Andrew Katsivas | GK2.12
 June 2018 | Docker (part 2) | Jack Ni | GK2.12
