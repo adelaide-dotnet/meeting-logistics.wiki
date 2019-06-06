@@ -7,6 +7,7 @@ Welcome to the Adelaide .NET User Group meeting logistics wiki!
 
 * Buy paper plates, plastic cups, and bottled water/soft drinks
 * Put drinks in fridge to cool overnight
+* Prepare and update 'welcome' PowerPoint slides
 
 # Hours before
 * Print out name tags
@@ -15,7 +16,8 @@ Welcome to the Adelaide .NET User Group meeting logistics wiki!
 
 Time | Action
 -----|-------
-5.00pm | (or earlier) Arrive and set up room. Put up direction signs if appropriate. 
+5.00pm | (or earlier) Arrive and set up room. <br>Put up direction signs if appropriate.
+5.10pm | Plug in laptop, microphone, test audio levels with Audacity
 5.30pm | Welcome. Introduce yourself, coming events
 5.40pm | What's New
 6.00pm | Introduce guest speaker. Presentation begins
