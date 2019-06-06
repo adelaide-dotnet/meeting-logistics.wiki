@@ -8,6 +8,9 @@ Welcome to the Adelaide .NET User Group meeting logistics wiki!
 * Buy paper plates, plastic cups, and bottled water/soft drinks
 * Put drinks in fridge to cool overnight
 
+# Hours before
+* Print out name tags
+
 # Meeting outline
 
 Time | Action
