@@ -5,8 +5,8 @@ Unless otherwise mentioned, meetings are 2nd Wednesday of the month, start at 5.
 | &nbsp;&nbsp;Date&nbsp;&nbsp; | Topic | Speaker | Location |
 | ----: | ----- | ------- | -------- |
 11‑Dec‑2019 |  |  | BH3‑11
-13‑Nov‑2019 |  |  | BH3‑11
-9‑Oct‑2019 |  | David Wengier | BH3‑12<br>(free after 5.30pm)
+13‑Nov‑2019 | TBA | Brad Bow | BH3‑11
+9‑Oct‑2019 | TBA | David Wengier | BH3‑12<br>(free after 5.30pm)
 11‑Sep‑2019 | TBA | Sam Fernando | BH3‑12<br>(free after 5.30pm)
 14‑Aug‑2019 | Chinafy your apps + Lessons you can steal from China | Adam Cogan | BH3‑12<br>(free after 5.30pm)
 10‑Jul‑2019 |  |  | BH3‑11
