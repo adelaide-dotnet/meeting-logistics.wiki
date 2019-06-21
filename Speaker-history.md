@@ -5,11 +5,11 @@ Unless otherwise mentioned, meetings are 2nd Wednesday of the month, start at 5.
 | &nbsp;&nbsp;Date&nbsp;&nbsp; | Topic | Speaker | Location |
 | ----: | ----- | ------- | -------- |
 11‑Dec‑2019 |  |  | BH3‑11
-13‑Nov‑2019 | Git? TBA | Brad Bow | BH3‑11
+13‑Nov‑2019 | Git tips<br>Blazor update? | Brad Bow<br>Ben Laan? | BH3‑11
 9‑Oct‑2019 | TBA | David Wengier | BH3‑12<br>(free after 5.30pm)
 11‑Sep‑2019 | TBA | Sam Fernando | BH3‑12<br>(free after 5.30pm)
 14‑Aug‑2019 | Chinafy your apps + Lessons you can steal from China | Adam Cogan | BH3‑12<br>(free after 5.30pm)
-10‑Jul‑2019 |  |  | BH3‑11
+10‑Jul‑2019 | Connect your Desktop Apps with the Microsoft Graph<br>Building a .NET documentation DevOps pipeline | Ming Man Chan<br>Mattias Karlsson | BH3‑11
 12‑Jun‑2019 | Unity with Cognitive Services | Scott Cabot | BH3‑11
 May 2019 | VS2019 Launch | David Gardiner and Andrew Best  | HH4-08
 Apr 2019 | Azure DevOps CI + Docker<br> Blazor | Jack Ni<br> Ben Laan | BH3-12
