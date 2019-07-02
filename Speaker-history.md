@@ -37,6 +37,9 @@ Mar 2017 | Load testing<br> Hololens | Ben Laan<br> Bronwen Zande |
 Feb 2017 | C# 7 | Jon Skeet | 
 Jan 2017 | OzCode | Helper | 
 Jan 2016 | IntelliTest and other unit testing tools | David Gardiner |
+[Feb 2015](https://www.meetup.com/Adelaide-dotNET/events/220132497/) | WinForms or WPF? - 10 years on | Paul Usher |
+[Jan 2015](https://www.meetup.com/Adelaide-dotNET/events/219301838/) | ASP.NET 5 projects, SideWaffle and more | Sayed Hashimi |
+[Dec 2014](https://www.meetup.com/Adelaide-dotNET/events/218956925/) | Claims Authentication with MembershipReboot | David Rogers |
 July 2014 | PowerShell for Developers | David Gardiner | 
 June 2014 | Kinect | Charlie Mun | 
 May 2014 | Code sharing between Win8, WP8 and Azure | Nick Hodge | 
