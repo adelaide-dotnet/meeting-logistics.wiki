@@ -4,8 +4,8 @@ Unless otherwise mentioned, meetings are 2nd Wednesday of the month, start at 5.
 
 | &nbsp;&nbsp;Date&nbsp;&nbsp; | Topic | Speaker | Location |
 | ----: | ----- | ------- | -------- |
-11‑Dec‑2019 |  |  | BH3‑11
-13‑Nov‑2019 | Git tips<br>Blazor update? | Brad Bow<br>Ben Laan? | BH3‑11
+11‑Dec‑2019 | Christmas break |  | 
+13‑Nov‑2019 | Git tips<br>.NET Core 3 Publishing | Brad Bow<br>David Gardiner | BH3‑11
 [9‑Oct‑2019](https://www.meetup.com/Adelaide-dotNET/events/263709749/) | Pragmatic Performance: When to care about perf, and what to do about it | David Wengier | BH3‑12<br>(free after 5.30pm)
 [11‑Sep‑2019](https://www.meetup.com/Adelaide-dotNET/events/264394658/) | Azure Logic App custom connectors | Sam Fernando | BH3‑12<br>(free after 5.30pm)
 14‑Aug‑2019 | Chinafy your apps + Lessons you can steal from China | Adam Cogan | BH3‑12<br>(free after 5.30pm)
