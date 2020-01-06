@@ -11,7 +11,7 @@ Unless otherwise mentioned, meetings are 2nd Wednesday of the month, start at 5.
 [12-Aug-2020]() |   |   | BH3-12 |
 [8-Jul-2020]()  |   |   | BH3-11 |
 [10-Jun-2020]() |   |   | BH3-11 |
-[13&ndash;May&ndash;2020]() |   |   | GK2-12 <br>(free from 6pm) |
+[13-May-2020]() |   |   | GK2-12 <br>(free from 6pm) |
 [8-Apr-2020]()  |   |   | GK2-12 <br>(free from 6pm) |
 [11-Mar-2020]() |   |   | GK2-12 <br>(free from 6pm) |
 [12-Feb-2020]() |   |   | BH3-11 |
@@ -37,17 +37,17 @@ Jun 2018 | Docker (part 2) | Jack Ni | GK2.12
 May 2018 | F#<br>Blockchain for Mobile | Stephen Hosking<br>Michael  | LB2.17
 Apr 2018 |  | Jim & Darren | BH3-11
 Mar 2018 | ASP.NET Core / Docker / EF Core | Jack Ni | H6-12
-Feb 2018 |  | Peter Griffith & Me | 
-Jan 2018 | Azure Functions | Sam Fernando | 
-Dec 2017 | .NET Hardware |  | 
-Nov 2017 | ReactiveUI | Geoffrey Huntley | 
-Jul 2017 | Lightning Talks? | Various | 
-Jun 2017 | Xamarin | Sean Rodda | 
-May 2017 | Architecture | David Rogers | 
-Apr 2017 | IoT<br> 2017 Launch | Jack Ni<br> Paul Usher | 
-Mar 2017 | Load testing<br> Hololens | Ben Laan<br> Bronwen Zande | 
-Feb 2017 | C# 7 | Jon Skeet | 
-Jan 2017 | OzCode | Helper | 
+Feb 2018 |  | Peter Griffith & Me |
+Jan 2018 | Azure Functions | Sam Fernando |
+Dec 2017 | .NET Hardware |  |
+Nov 2017 | ReactiveUI | Geoffrey Huntley |
+Jul 2017 | Lightning Talks? | Various |
+Jun 2017 | Xamarin | Sean Rodda |
+May 2017 | Architecture | David Rogers |
+Apr 2017 | IoT<br> 2017 Launch | Jack Ni<br> Paul Usher |
+Mar 2017 | Load testing<br> Hololens | Ben Laan<br> Bronwen Zande |
+Feb 2017 | C# 7 | Jon Skeet |
+Jan 2017 | OzCode | Helper |
 Jan 2016 | IntelliTest and other unit testing tools | David Gardiner |
 [Feb 2015](https://www.meetup.com/Adelaide-dotNET/events/220132497/) | WinForms or WPF? - 10 years on | Paul Usher |
 [Jan 2015](https://www.meetup.com/Adelaide-dotNET/events/219301838/) | ASP.NET 5 projects, SideWaffle and more | Sayed Hashimi |
