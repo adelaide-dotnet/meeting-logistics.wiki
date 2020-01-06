@@ -1,20 +1,20 @@
 Past and planned speakers.
 
-Unless otherwise mentioned, meetings are 2nd Wednesday of the month, start at 5.30pm, with first speaker at 6pm.
+Unless otherwise mentioned, meetings are 2nd Wednesday of the month, start at 5.30pm, with first speaker starting at 6pm.
 
 | Date          | Topic | Speaker | Location |
 | ------------: | ----- | ------- | -------- |
-[9-Dec-2020]()  |   |   | BH3-11 |
-[11-Nov-2020]() |   |   | BH3-11 |
-[14-Oct-2020]() |   |   | RR4-11 |
-[9-Sep-2020]()  |   |   | RR4-11 |
-[12-Aug-2020]() |   |   | BH3-12 |
-[8-Jul-2020]()  |   |   | BH3-11 |
-[10-Jun-2020]() |   |   | BH3-11 |
-[13&#8209;May&#8209;2020]()| | | GK2-12 <br>(free from 6pm) |
-[8-Apr-2020]()  |   |   | GK2-12 <br>(free from 6pm) |
-[11-Mar-2020]() |   |   | GK2-12 <br>(free from 6pm) |
-[12-Feb-2020]() |   |   | BH3-11 |
+[9-Dec-2020]()  |       | [Speaker UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=Meeting&iso=20201209T1800&p1=5&ah=1) | BH3-11 |
+[11-Nov-2020]() |       | [Speaker UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=Meeting&iso=20201111T1800&p1=5&ah=1) | BH3-11 |
+[14-Oct-2020]() |       | [Speaker UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=Meeting&iso=20201014T1800&p1=5&ah=1) | RR4-11 |
+[9-Sep-2020]()  |       | [Speaker UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=Meeting&iso=20200909T1800&p1=5&ah=1) | RR4-11 |
+[12-Aug-2020]() |       | [Speaker UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=Meeting&iso=20200812T1800&p1=5&ah=1) | BH3-12 |
+[8-Jul-2020]()  |       | [Speaker UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=Meeting&iso=20200708T1800&p1=5&ah=1) | BH3-11 |
+[10-Jun-2020]() |       | [Speaker UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=Meeting&iso=20200610T1800&p1=5&ah=1) | BH3-11 |
+[13&#8209;May&#8209;2020]()| | [Speaker UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=Meeting&iso=20200513T1830&p1=5&ah=1) | GK2-12 <br>(free from 6pm) |
+[8-Apr-2020]()  |   | [Speaker UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=Meeting&iso=20200408T1830&p1=5&ah=1) | GK2-12 <br>(free from 6pm) |
+[11-Mar-2020]() |   | [Speaker UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=Meeting&iso=20200311T1830&p1=5&ah=1) | GK2-12 <br>(free from 6pm) |
+[12-Feb-2020]() |   | [Speaker UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=Meeting&iso=20200212T1800&p1=5&ah=1) | BH3-11 |
 Jan 2020 | Christmas break | |
 Dec 2019 | Christmas break | |
 [13‑Nov‑2019](https://www.meetup.com/Adelaide-dotNET/events/265896189/) | Git tips<br>.NET Core 3 Publishing | Brad Bow<br>David Gardiner | BH3‑11
