@@ -2,8 +2,8 @@ Past and planned speakers.
 
 Unless otherwise mentioned, meetings are 2nd Wednesday of the month, start at 5.30pm, with first speaker at 6pm.
 
-| &nbsp;&nbsp;&nbsp;Date&nbsp;&nbsp;&nbsp; | Topic | Speaker | Location |
-| ----: | ----- | ------- | -------- |
+| Date          | Topic | Speaker | Location |
+| ------------: | ----- | ------- | -------- |
 [9-Dec-2020]()  |   |   | BH3-11 |
 [11-Nov-2020]() |   |   | BH3-11 |
 [14-Oct-2020]() |   |   | RR4-11 |
@@ -11,7 +11,7 @@ Unless otherwise mentioned, meetings are 2nd Wednesday of the month, start at 5.
 [12-Aug-2020]() |   |   | BH3-12 |
 [8-Jul-2020]()  |   |   | BH3-11 |
 [10-Jun-2020]() |   |   | BH3-11 |
-[13-May-2020]() |   |   | GK2-12 <br>(free from 6pm) |
+[13&#8209;May&#8209;2020]()| | | GK2-12 <br>(free from 6pm) |
 [8-Apr-2020]()  |   |   | GK2-12 <br>(free from 6pm) |
 [11-Mar-2020]() |   |   | GK2-12 <br>(free from 6pm) |
 [12-Feb-2020]() |   |   | BH3-11 |
