@@ -14,7 +14,7 @@ Unless otherwise mentioned, meetings are 2nd Wednesday of the month, start at 5.
 [13&#8209;May&#8209;2020]()| Using the Compiler API in Real-World Scenarios | Jason Bock [Speaker UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=Meeting&iso=20200513T1830&p1=5&ah=1) | GK2-12 <br>(free from 6pm) |
 [8-Apr-2020]()  |   | [Speaker UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=Meeting&iso=20200408T1830&p1=5&ah=1) | GK2-12 <br>(free from 6pm) |
 [11-Mar-2020]() | (Un)Reliable Builds | David Gardiner [Speaker UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=Meeting&iso=20200311T1830&p1=5&ah=1) | GK2-12 <br>(free from 6pm) |
-[12-Feb-2020]() | Stripe | Darren Neimke [Speaker UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=Meeting&iso=20200212T1800&p1=5&ah=1) | BH3-11 |
+[12-Feb-2020](https://www.meetup.com/Adelaide-dotNET/events/267893467/) | Using Stripe to sell products online | Darren Neimke [Speaker UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=Meeting&iso=20200212T1800&p1=5&ah=1) | BH3-11 |
 Jan 2020 | Christmas break | |
 Dec 2019 | Christmas break | |
 [13‑Nov‑2019](https://www.meetup.com/Adelaide-dotNET/events/265896189/) | Git tips<br>.NET Core 3 Publishing | Brad Bow<br>David Gardiner | BH3‑11
