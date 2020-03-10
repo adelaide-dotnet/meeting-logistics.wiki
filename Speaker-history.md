@@ -12,7 +12,7 @@ Unless otherwise mentioned, meetings are 2nd Wednesday of the month, start at 5.
 [8-Jul-2020]()  |       | [Speaker UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=Meeting&iso=20200708T1800&p1=5&ah=1) | BH3-11 |
 [10-Jun-2020]() |       | [Speaker UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=Meeting&iso=20200610T1800&p1=5&ah=1) | BH3-11 |
 [13&#8209;May&#8209;2020]()| Using the Compiler API in Real-World Scenarios | Jason Bock [Speaker UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=Meeting&iso=20200513T1830&p1=5&ah=1) | GK2-12 <br>(free from 6pm) |
-[8-Apr-2020]()  |   | [Speaker UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=Meeting&iso=20200408T1830&p1=5&ah=1) | GK2-12 <br>(free from 6pm) |
+[8-Apr-2020]()  | Learn Authentication The Hard Way  | Andrew Best [Speaker UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=Meeting&iso=20200408T1830&p1=5&ah=1) | GK2-12 <br>(free from 6pm) |
 [11-Mar-2020](https://www.meetup.com/Adelaide-dotNET/events/268772046/) | Serverless .NET Core with AWS SAM | Taylor Goodall [Speaker UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=Meeting&iso=20200311T1830&p1=5&ah=1) | GK2-12 <br>(free from 6pm) |
 [12-Feb-2020](https://www.meetup.com/Adelaide-dotNET/events/267893467/) | Using Stripe to sell products online | Darren Neimke [Speaker UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=Meeting&iso=20200212T1800&p1=5&ah=1) | BH3-11 |
 Jan 2020 | Christmas break | |
