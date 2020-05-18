@@ -10,7 +10,7 @@ Unless otherwise mentioned, meetings are 2nd Wednesday of the month, start at 5.
 [9-Sep-2020]()  |       | [Speaker UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=Meeting&iso=20200909T1800&p1=5&ah=1) | RR4-11 |
 [12-Aug-2020]() |       | [Speaker UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=Meeting&iso=20200812T1800&p1=5&ah=1) | BH3-12 |
 [8-Jul-2020]()  |       | [Speaker UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=Meeting&iso=20200708T1800&p1=5&ah=1) | BH3-11 |
-[10-Jun-2020]() |       | [Speaker UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=Meeting&iso=20200610T1800&p1=5&ah=1) | BH3-11 |
+[10-Jun-2020]() | Vue to a skill | Shawn Wildermuth [Speaker UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=Meeting&iso=20200610T1200&p1=5&ah=1) | Online (Lunch) |
 [13&#8209;May&#8209;2020]()| Using the Compiler API in Real-World Scenarios | Jason Bock [Speaker UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=Meeting&iso=20200513T1830&p1=5&ah=1) | GK2-12 <br>(free from 6pm) |
 [8-Apr-2020]()  | Learn Authentication The Hard Way  | Andrew Best [Speaker UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=Meeting&iso=20200408T1830&p1=5&ah=1) | GK2-12 <br>(free from 6pm) |
 [11-Mar-2020](https://www.meetup.com/Adelaide-dotNET/events/268772046/) | Serverless .NET Core with AWS SAM | Taylor Goodall [Speaker UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=Meeting&iso=20200311T1830&p1=5&ah=1) | GK2-12 <br>(free from 6pm) |
