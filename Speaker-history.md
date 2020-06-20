@@ -8,7 +8,7 @@ Unless otherwise mentioned, meetings are 2nd Wednesday of the month, start at 5.
 [11-Nov-2020]() |       | [Speaker UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=Meeting&iso=20201111T1800&p1=5&ah=1) | BH3-11 |
 [14-Oct-2020]() |       | [Speaker UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=Meeting&iso=20201014T1800&p1=5&ah=1) | RR4-11 |
 [9-Sep-2020]()  |       | [Speaker UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=Meeting&iso=20200909T1800&p1=5&ah=1) | RR4-11 |
-[12-Aug-2020]() |       | [Speaker UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=Meeting&iso=20200812T1800&p1=5&ah=1) | BH3-12 |
+[12-Aug-2020]() | Harder, Better, Faster, Stronger Builds | David Gardiner [Speaker UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=Meeting&iso=20200812T1800&p1=5&ah=1) | BH3-12 |
 [8-Jul-2020]()  |       | [Speaker UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=Meeting&iso=20200708T1800&p1=5&ah=1) | BH3-11 |
 [10-Jun-2020](https://www.meetup.com/Adelaide-dotNET/events/270718564) | Vue to a skill | Shawn Wildermuth [Speaker UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=Meeting&iso=20200610T1200&p1=5&ah=1) | Online (Lunch) |
 [13&#8209;May&#8209;2020]()| Using the Compiler API in Real-World Scenarios | Jason Bock [Speaker UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=Meeting&iso=20200513T1830&p1=5&ah=1) | Online |
