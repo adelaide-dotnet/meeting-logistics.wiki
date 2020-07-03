@@ -9,7 +9,7 @@ Unless otherwise mentioned, meetings are 2nd Wednesday of the month, start at 5.
 [14-Oct-2020]() |       | [Speaker UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=Meeting&iso=20201014T1800&p1=5&ah=1) | RR4-11 |
 [9-Sep-2020]()  |       | [Speaker UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=Meeting&iso=20200909T1800&p1=5&ah=1) | RR4-11 |
 [12-Aug-2020]() | Harder, Better, Faster, Stronger Builds | David Gardiner [Speaker UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=Meeting&iso=20200812T1800&p1=5&ah=1) | BH3-12 |
-[8-Jul-2020]()  |       | [Speaker UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=Meeting&iso=20200708T1800&p1=5&ah=1) | BH3-11 |
+[8-Jul-2020](https://www.meetup.com/Adelaide-dotNET/events/271620230/) | Ethics In A World of Ever-Growing AI | Bronwen Zande [Speaker UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=Meeting&iso=20200708T1800&p1=5&ah=1) | Online (Lunch) |
 [10-Jun-2020](https://www.meetup.com/Adelaide-dotNET/events/270718564) | Vue to a skill | Shawn Wildermuth [Speaker UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=Meeting&iso=20200610T1200&p1=5&ah=1) | Online (Lunch) |
 [13&#8209;May&#8209;2020]()| Using the Compiler API in Real-World Scenarios | Jason Bock [Speaker UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=Meeting&iso=20200513T1830&p1=5&ah=1) | Online |
 [8-Apr-2020]()  | Learn Authentication The Hard Way  | Andrew Best [Speaker UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=Meeting&iso=20200408T1830&p1=5&ah=1) | Online |
