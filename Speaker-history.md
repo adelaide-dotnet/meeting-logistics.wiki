@@ -5,8 +5,8 @@ Unless otherwise mentioned, meetings are 2nd Wednesday of the month, start at 5.
 | Date          | Topic | Speaker | Location |
 | ------------: | ----- | ------- | -------- |
 [9-Dec-2020]()  |       | [Speaker UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=Meeting&iso=20201209T1800&p1=5&ah=1) | BH3-11 |
-[11-Nov-2020]() |       | [Speaker UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=Meeting&iso=20201111T1800&p1=5&ah=1) | BH3-11 |
-[14-Oct-2020]() |       | [Midday](https://www.timeanddate.com/worldclock/fixedtime.html?msg=Meeting&iso=20201014T12&p1=5&ah=1) or [Evening](https://www.timeanddate.com/worldclock/fixedtime.html?msg=Meeting&iso=20201014T1800&p1=5&ah=1) | Online (Lunch) |
+[11-Nov-2020]() |       | [Midday](https://www.timeanddate.com/worldclock/fixedtime.html?msg=Meeting&iso=20201111T12&p1=5&ah=1) or [Evening](https://www.timeanddate.com/worldclock/fixedtime.html?msg=Meeting&iso=20201111T1800&p1=5&ah=1) | Online |
+[14-Oct-2020]() |       | [Midday](https://www.timeanddate.com/worldclock/fixedtime.html?msg=Meeting&iso=20201014T12&p1=5&ah=1) or [Evening](https://www.timeanddate.com/worldclock/fixedtime.html?msg=Meeting&iso=20201014T1800&p1=5&ah=1) | Online |
 [9-Sep-2020](https://www.meetup.com/Adelaide-dotNET/events/272666555/) | Harder, Better, Faster, Stronger Builds | David Gardiner [Speaker UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=Meeting&iso=20200909T1800&p1=5&ah=1) | Online (Lunch) |
 [12-Aug-2020](https://www.meetup.com/Adelaide-dotNET/events/271828463/) | Make the Web Faster!| Robert Boedigheimer [Speaker UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=Meeting&iso=20200812T12&p1=5&ah=1&am=30) | Online (Lunch) |
 [8-Jul-2020](https://www.meetup.com/Adelaide-dotNET/events/271620230/) | Ethics In A World of Ever-Growing AI | Bronwen Zande [Speaker UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=Meeting&iso=20200708T1800&p1=5&ah=1) | Online (Lunch) |
