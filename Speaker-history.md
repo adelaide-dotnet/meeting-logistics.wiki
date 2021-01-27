@@ -16,7 +16,7 @@ Unless otherwise mentioned, meetings are 2nd Wednesday of the month, start at 5.
 [12-May-2021](https://www.meetup.com/en-AU/Adelaide-dotNet/events/) | | | UniSA City West JS1-13 |
 [14-Apr-2021](https://www.meetup.com/en-AU/Adelaide-dotNet/events/) | | | TBC |
 [10-Mar-2021](https://www.meetup.com/en-AU/Adelaide-dotNet/events/) | | | UniSA City West JS1-13 |
-[10-Feb-2021](https://www.meetup.com/en-AU/Adelaide-dotNET/events/275997736) | FIDO Authentication | Jack Li | UniSA City West JS3-13A |
+[10-Feb-2021](https://www.meetup.com/en-AU/Adelaide-dotNET/events/275997736) | FIDO Authentication | Jack Ni | UniSA City West JS3-13A |
 [9-Dec-2020](https://www.meetup.com/en-AU/Adelaide-dotNET/events/274054622/)  | Databases in the Microservices World | Rob Richardson | Online (Lunch) |
 [11-Nov-2020](https://www.meetup.com/en-AU/Adelaide-dotNET/events/273922079/) | Lightning talks | Tim Covark, Matt Astachnowicz, Ben Laan| Online (Evening) |
 [14-Oct-2020](https://www.meetup.com/en-AU/Adelaide-dotNET/events/273153910/) | C# Source Generators - Write code that writes code | David Wengier | Online (Lunch) |
