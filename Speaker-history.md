@@ -2,7 +2,7 @@ Past and planned speakers.
 
 Unless otherwise mentioned, meetings are 2nd Wednesday of the month, start at 5.30pm, with first speaker starting at 6pm.
 
-*Note that COVID has meant we're now meeting online, likely for the remainder of 2020, and having more lunchtime meetings*
+*For 2021 we're hoping to meet in-person, but will be monitoring the latest [South Australian COVID-19 restrictions](https://www.covid-19.sa.gov.au/restrictions-and-responsibilities/activities-and-gatherings). We do have the ability to run meetings virtually if in-person is not possible (like we did in 2020)*
 
 | Date          | Topic | Speaker | Location |
 | ------------: | ----- | ------- | -------- |
