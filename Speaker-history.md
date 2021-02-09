@@ -13,7 +13,7 @@ Unless otherwise mentioned, meetings are 2nd Wednesday of the month, start at 5.
 [11-Aug-2021](https://www.meetup.com/en-AU/Adelaide-dotNet/events/) | | | UniSA City West JS1-13 |
 [14-Jul-2021](https://www.meetup.com/en-AU/Adelaide-dotNet/events/) | | | UniSA City West JS1-13 |
 [9-Jun-2021](https://www.meetup.com/en-AU/Adelaide-dotNet/events/)  | TBA | Paul Usher | UniSA City West JS1-13 |
-[12-May-2021](https://www.meetup.com/en-AU/Adelaide-dotNet/events/) | | | UniSA City West JS1-13 |
+[12-May-2021](https://www.meetup.com/en-AU/Adelaide-dotNet/events/) | .NET Perf (TBC) | James Turner | UniSA City West JS1-13 |
 [14-Apr-2021](https://www.meetup.com/en-AU/Adelaide-dotNet/events/) | Blazor | Darren Neimke and Sahan Serasinghe | UniSA City West JS3-13A |
 [10-Mar-2021](https://www.meetup.com/en-AU/Adelaide-dotNet/events/) | | | UniSA City West JS1-13 |
 [10-Feb-2021](https://www.meetup.com/en-AU/Adelaide-dotNET/events/275997736) | FIDO Authentication | Jack Ni | UniSA City West JS3-13A |
