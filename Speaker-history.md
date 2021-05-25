@@ -52,9 +52,12 @@ Apr 2018 |  | Jim & Darren | BH3-11
 Mar 2018 | ASP.NET Core / Docker / EF Core | Jack Ni | H6-12
 Feb 2018 |  | Peter Griffith & Me |
 Jan 2018 | Azure Functions | Sam Fernando |
-Dec 2017 | .NET Hardware |  |
+[Dec 2017](https://www.meetup.com/Adelaide-dotNET/events/244245302/) | .NET on FPGAs<br>Cake Build Automation | Zoltán Lehóczky<br>David Gardiner |
 Nov 2017 | ReactiveUI | Geoffrey Huntley |
-Jul 2017 | Lightning Talks? | Various |
+[Oct 2017](https://www.meetup.com/Adelaide-dotNET/events/243797389/) | Introduction to Microsoft Bot Framework | Sam Fernando |
+[Sep 2017](https://www.meetup.com/Adelaide-dotNET/events/242685796/) | 2nd Annual 'Hang out, talk and code' | |
+[Aug 2017](https://www.meetup.com/Adelaide-dotNET/events/242028108/) | Azure API Management | Bill Chesnut |
+[Jul 2017](https://www.meetup.com/Adelaide-dotNET/events/241185386/) | Azure Cognitive Services<br>Lightning Talks | Paul Usher<br>Various |
 Jun 2017 | Xamarin | Sean Rodda |
 May 2017 | Architecture | David Rogers |
 Apr 2017 | IoT<br> 2017 Launch | Jack Ni<br> Paul Usher |
