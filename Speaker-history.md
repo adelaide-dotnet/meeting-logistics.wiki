@@ -9,10 +9,10 @@ Unless otherwise mentioned, meetings are 2nd Wednesday of the month, start at 5.
 [8-Dec-2021](https://www.meetup.com/en-AU/Adelaide-dotNet/events/)  | | | UniSA City West JS1-13 |
 [10-Nov-2021](https://www.meetup.com/en-AU/Adelaide-dotNet/events/) | | | UniSA City West JS1-13 |
 [13-Oct-2021](https://www.meetup.com/en-AU/Adelaide-dotNet/events/) | | | UniSA City West JS1-13 |
-[8-Sep-2021](https://www.meetup.com/en-AU/Adelaide-dotNet/events/)  | | | UniSA City West JS1-13 |
+[8-Sep-2021](https://www.meetup.com/en-AU/Adelaide-dotNet/events/)  | Blazor and Xamarin Forms | Paul Usher | UniSA City West JS1-13 |
 [11-Aug-2021](https://www.meetup.com/en-AU/Adelaide-dotNet/events/) | | | UniSA City West JS1-13 |
 [14-Jul-2021](https://www.meetup.com/en-AU/Adelaide-dotNet/events/) | | | UniSA City West JS1-13 |
-[9-Jun-2021](https://www.meetup.com/en-AU/Adelaide-dotNet/events/)  | TBA | Paul Usher | UniSA City West JS1-13 |
+[9-Jun-2021](https://www.meetup.com/en-AU/Adelaide-dotNet/events/)  | (Cancelled due to ill health) | | UniSA City West JS1-13 |
 [12-May-2021](https://www.meetup.com/Adelaide-dotNET/events/277827657/) | .NET Perf<br>Cryptography 101 | James Turner<br>Robert Boedigheimer | UniSA City West JS1-13 |
 [14-Apr-2021](https://www.meetup.com/Adelaide-dotNET/events/276984046/) | Blazor | Darren Neimke and Sahan Serasinghe | UniSA City West JS3-13A |
 [10-Mar-2021](https://www.meetup.com/Adelaide-dotNET/events/276390975/) | Azure Managed Services Identity, Logic Apps and Functions | Bill Chesnut | UniSA City West JS1-13 |
