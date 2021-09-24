@@ -7,7 +7,7 @@ Unless otherwise mentioned, meetings are 2nd Wednesday of the month, start at 5.
 | Date          | Topic | Speaker | Location |
 | ------------: | ----- | ------- | -------- |
 [8-Dec-2021](https://www.meetup.com/en-AU/Adelaide-dotNet/events/)  | Golang for .NET Developers | Sahan Serasinghe | UniSA City West JS1-13 |
-[10-Nov-2021](https://www.meetup.com/en-AU/Adelaide-dotNet/events/) | Low-code apps | Sam Fernando | UniSA City West JS1-13 |
+[10-Nov-2021](https://www.meetup.com/en-AU/Adelaide-dotNet/events/) | .NET 6? | | UniSA City West JS1-13 |
 [13-Oct-2021](https://www.meetup.com/en-AU/Adelaide-dotNet/events/) | MassTransit | Taylor Goodall | UniSA City West JS1-13 |
 [8-Sep-2021](https://www.meetup.com/en-AU/Adelaide-dotNET/events/280377800/)  | Blazor and Xamarin Forms | Paul Usher | UniSA City West JS1-13 |
 [11-Aug-2021](https://www.meetup.com/Adelaide-dotNET/events/279585389/) | .NET Framework Containers | Simon Waight | UniSA City West JS1-13 |
