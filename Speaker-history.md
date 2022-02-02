@@ -6,6 +6,8 @@ Unless otherwise mentioned, meetings are 2nd Wednesday of the month, start at 5.
 
 | Date          | Topic | Speaker | Location |
 | ------------: | ----- | ------- | -------- |
+[9-Mar-2022](https://www.meetup.com/en-AU/Adelaide-dotNet/events/)  | Visual Studio 2022 | Kendra Havens | Online (lunch) |
+[9-Feb-2022](https://www.meetup.com/en-AU/Adelaide-dotNet/events/)  | Scalability Architectures in Commercial Software | Ryan Rowston, Esayas Huluka and Luca Gnezda | Online |
 [8-Dec-2021](https://www.meetup.com/en-AU/Adelaide-dotNet/events/)  | Golang for .NET Developers | Sahan Serasinghe | UniSA City West JS1-13 |
 [10-Nov-2021](https://www.meetup.com/en-AU/Adelaide-dotNet/events/) | .NET 6? | | UniSA City West JS1-13 |
 [13-Oct-2021](https://www.meetup.com/en-AU/Adelaide-dotNet/events/) | MassTransit | Taylor Goodall | UniSA City West JS1-13 |
