@@ -6,11 +6,20 @@ Unless otherwise mentioned, meetings are 2nd Wednesday of the month, start at 5.
 
 | Date          | Topic | Speaker | Location |
 | ------------: | ----- | ------- | -------- |
+[14-Dec-2022](https://www.meetup.com/Adelaide-dotNET/events/)  | | | UniSA City West JS5-13 |
+[9-Nov-2022](https://www.meetup.com/Adelaide-dotNET/events/)  | | | UniSA City West JS1-13 |
+[12-Oct-2022](https://www.meetup.com/Adelaide-dotNET/events/)  | | | UniSA City West JS1-13 |
+[14-Sep-2022](https://www.meetup.com/Adelaide-dotNET/events/)  | | | UniSA City West JS1-13 |
+[10-Aug-2022](https://www.meetup.com/Adelaide-dotNET/events/)  | | | UniSA City West JS1-13 |
+[13-Jul-2022](https://www.meetup.com/Adelaide-dotNET/events/)  | | | UniSA City West JS1-13 |
+[8-Jun-2022](https://www.meetup.com/Adelaide-dotNET/events/)  | | | UniSA City West JS1-13 |
+[11-May-2022](https://www.meetup.com/Adelaide-dotNET/events/)  | | | UniSA City West JS1-13 |
+[13-Apr-2022](https://www.meetup.com/Adelaide-dotNET/events/)  | | | UniSA City West JS5-13 |
 [9-Mar-2022](https://www.meetup.com/en-AU/Adelaide-dotNet/events/)  | Visual Studio 2022 | Kendra Havens | Online (lunch) |
-[9-Feb-2022](https://www.meetup.com/en-AU/Adelaide-dotNet/events/)  | Scalability Architectures in Commercial Software | Ryan Rowston, Esayas Huluka and Luca Gnezda | Online |
-[8-Dec-2021](https://www.meetup.com/en-AU/Adelaide-dotNet/events/)  | Golang for .NET Developers | Sahan Serasinghe | UniSA City West JS1-13 |
-[10-Nov-2021](https://www.meetup.com/en-AU/Adelaide-dotNet/events/) | .NET 6? | | UniSA City West JS1-13 |
-[13-Oct-2021](https://www.meetup.com/en-AU/Adelaide-dotNet/events/) | MassTransit | Taylor Goodall | UniSA City West JS1-13 |
+[9-Feb-2022](https://www.meetup.com/Adelaide-dotNET/events/283308284/)  | Scalability Architectures in Commercial Software | Ryan Rowston, Esayas Huluka and Luca Gnezda | Online |
+[8-Dec-2021](https://www.meetup.com/Adelaide-dotNET/events/282173557/)  | Golang for .NET Developers | Sahan Serasinghe | UniSA City West JS1-13 |
+[10-Nov-2021](https://www.meetup.com/Adelaide-dotNET/events/280982508/) | .NET 6 Launch | David Gardiner | UniSA City West JS1-13 |
+[13-Oct-2021](https://www.meetup.com/Adelaide-dotNET/events/281088314/) | MassTransit | Taylor Goodall | UniSA City West JS1-13 |
 [8-Sep-2021](https://www.meetup.com/en-AU/Adelaide-dotNET/events/280377800/)  | Blazor and Xamarin Forms | Paul Usher | UniSA City West JS1-13 |
 [11-Aug-2021](https://www.meetup.com/Adelaide-dotNET/events/279585389/) | .NET Framework Containers | Simon Waight | UniSA City West JS1-13 |
 [14-Jul-2021](https://www.meetup.com/en-AU/Adelaide-dotNET/events/278946503/) | Funky Azure Functions with .NET 5 and 6 | David Gardiner | UniSA City West JS1-13 |
