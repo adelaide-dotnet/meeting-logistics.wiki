@@ -13,9 +13,9 @@ Unless otherwise mentioned, meetings are 2nd Wednesday of the month, start at 5.
 [10-Aug-2022](https://www.meetup.com/Adelaide-dotNET/events/)  | | | UniSA City West JS1-13 |
 [13-Jul-2022](https://www.meetup.com/Adelaide-dotNET/events/)  | | | UniSA City West JS1-13 |
 [8-Jun-2022](https://www.meetup.com/Adelaide-dotNET/events/)  | | | UniSA City West JS1-13 |
-[11-May-2022](https://www.meetup.com/Adelaide-dotNET/events/)  | | | UniSA City West JS1-13 |
-[13-Apr-2022](https://www.meetup.com/Adelaide-dotNET/events/)  | | | UniSA City West JS5-13 |
-[9-Mar-2022](https://www.meetup.com/en-AU/Adelaide-dotNet/events/)  | Visual Studio 2022 | Kendra Havens | Online (lunch) |
+[11-May-2022](https://www.meetup.com/Adelaide-dotNET/events/285489647/) | .NET Snapshot testing with Verify | Simon Cropp | (Online) |
+[13-Apr-2022](https://www.meetup.com/Adelaide-dotNET/events/285052961/) | .NET on AKS the easy way | John Azariah | (Online) |
+[9-Mar-2022](https://www.meetup.com/Adelaide-dotNET/events/283905814/)  | Visual Studio 2022 | Kendra Havens | Online (lunch) |
 [9-Feb-2022](https://www.meetup.com/Adelaide-dotNET/events/283308284/)  | Scalability Architectures in Commercial Software | Ryan Rowston, Esayas Huluka and Luca Gnezda | Online |
 [8-Dec-2021](https://www.meetup.com/Adelaide-dotNET/events/282173557/)  | Golang for .NET Developers | Sahan Serasinghe | UniSA City West JS1-13 |
 [10-Nov-2021](https://www.meetup.com/Adelaide-dotNET/events/280982508/) | .NET 6 Launch | David Gardiner | UniSA City West JS1-13 |
