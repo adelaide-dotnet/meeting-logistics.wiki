@@ -11,8 +11,8 @@ Unless otherwise mentioned, meetings are 2nd Wednesday of the month, start at 5.
 [12-Oct-2022](https://www.meetup.com/Adelaide-dotNET/events/)  | | | UniSA City West JS1-13 |
 [14-Sep-2022](https://www.meetup.com/Adelaide-dotNET/events/)  | | | UniSA City West JS1-13 |
 [10-Aug-2022](https://www.meetup.com/Adelaide-dotNET/events/)  | | | UniSA City West JS1-13 |
-[13-Jul-2022](https://www.meetup.com/Adelaide-dotNET/events/)  | | | UniSA City West JS1-13 |
-[8-Jun-2022](https://www.meetup.com/Adelaide-dotNET/events/)  | | | UniSA City West JS1-13 |
+[13-Jul-2022](https://www.meetup.com/Adelaide-dotNET/events/285736667/) | Build After-party| | UniSA City West JS1-13 |
+[8-Jun-2022](https://www.meetup.com/Adelaide-dotNET/events/285856190/)  | Database Internals | Rob Farley | UniSA City West JS3-13A |
 [11-May-2022](https://www.meetup.com/Adelaide-dotNET/events/285489647/) | .NET Snapshot testing with Verify | Simon Cropp | (Online) |
 [13-Apr-2022](https://www.meetup.com/Adelaide-dotNET/events/285052961/) | .NET on AKS the easy way | John Azariah | (Online) |
 [9-Mar-2022](https://www.meetup.com/Adelaide-dotNET/events/283905814/)  | Visual Studio 2022 | Kendra Havens | Online (lunch) |
