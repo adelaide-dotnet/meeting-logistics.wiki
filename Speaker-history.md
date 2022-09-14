@@ -7,10 +7,10 @@ Unless otherwise mentioned, meetings are 2nd Wednesday of the month, start at 5.
 | Date          | Topic | Speaker | Location |
 | ------------: | ----- | ------- | -------- |
 [14-Dec-2022](https://www.meetup.com/Adelaide-dotNET/events/)  | | | UniSA City West JS5-13 |
-[9-Nov-2022](https://www.meetup.com/Adelaide-dotNET/events/)  | | | UniSA City West JS1-13 |
-[12-Oct-2022](https://www.meetup.com/Adelaide-dotNET/events/)  | TBC | Simon Holman? | UniSA City West JS1-13 |
-[14-Sep-2022](https://www.meetup.com/Adelaide-dotNET/events/)  | DAPR | Jasim Schluter and Paramesh Gunasekaran | UniSA City West JS1-13 |
-[10-Aug-2022](https://www.meetup.com/Adelaide-dotNET/events/)  | MAUI? | | UniSA City West JS1-13 |
+[9-Nov-2022](https://www.meetup.com/Adelaide-dotNET/events/)  | TBC | Simon Holman | UniSA City West JS1-13 |
+[12-Oct-2022](https://www.meetup.com/Adelaide-dotNET/events/)  |  | | UniSA City West JS1-13 |
+[14-Sep-2022](https://www.meetup.com/Adelaide-dotNET/events/)  | Uno Platform | Nick Randolph | UniSA City West JS1-13 |
+[10-Aug-2022](https://www.meetup.com/Adelaide-dotNET/events/)  | DAPR | Jasim Schluter and Paramesh Gunasekaran | UniSA City West JS1-13 |
 [13-Jul-2022](https://www.meetup.com/Adelaide-dotNET/events/285736667/) | Build After-party| | UniSA City West JS1-13 |
 [8-Jun-2022](https://www.meetup.com/Adelaide-dotNET/events/285856190/)  | Database Internals | Rob Farley | UniSA City West JS3-13A |
 [11-May-2022](https://www.meetup.com/Adelaide-dotNET/events/285489647/) | .NET Snapshot testing with Verify | Simon Cropp | (Online) |
