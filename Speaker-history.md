@@ -7,10 +7,10 @@ Unless otherwise mentioned, meetings are 2nd Wednesday of the month, start at 5.
 | Date          | Topic | Speaker | Location |
 | ------------: | ----- | ------- | -------- |
 [14-Dec-2022](https://www.meetup.com/Adelaide-dotNET/events/)  | | | UniSA City West JS5-13 |
-[9-Nov-2022](https://www.meetup.com/Adelaide-dotNET/events/)  | TBC | Simon Holman | UniSA City West JS1-13 |
+[9-Nov-2022](https://www.meetup.com/Adelaide-dotNET/events/)  | Clean architectures | Simon Holman | UniSA City West JS1-13 |
 [12-Oct-2022](https://www.meetup.com/Adelaide-dotNET/events/)  |  | | UniSA City West JS1-13 |
-[14-Sep-2022](https://www.meetup.com/Adelaide-dotNET/events/)  | Uno Platform | Nick Randolph | UniSA City West JS1-13 |
-[10-Aug-2022](https://www.meetup.com/Adelaide-dotNET/events/)  | DAPR | Jasim Schluter and Paramesh Gunasekaran | UniSA City West JS1-13 |
+[14-Sep-2022](https://www.meetup.com/adelaide-dotnet/events/288153463/)  | Uno Platform | Nick Randolph | UniSA City West JS1-13 and Online |
+[10-Aug-2022](https://www.meetup.com/adelaide-dotnet/events/287527133/)  | DAPR | Jasim Schluter and Paramesh Gunasekaran | (Online) |
 [13-Jul-2022](https://www.meetup.com/Adelaide-dotNET/events/285736667/) | Build After-party| | UniSA City West JS1-13 |
 [8-Jun-2022](https://www.meetup.com/Adelaide-dotNET/events/285856190/)  | Database Internals | Rob Farley | UniSA City West JS3-13A |
 [11-May-2022](https://www.meetup.com/Adelaide-dotNET/events/285489647/) | .NET Snapshot testing with Verify | Simon Cropp | (Online) |
@@ -20,9 +20,9 @@ Unless otherwise mentioned, meetings are 2nd Wednesday of the month, start at 5.
 [8-Dec-2021](https://www.meetup.com/Adelaide-dotNET/events/282173557/)  | Golang for .NET Developers | Sahan Serasinghe | UniSA City West JS1-13 |
 [10-Nov-2021](https://www.meetup.com/Adelaide-dotNET/events/280982508/) | .NET 6 Launch | David Gardiner | UniSA City West JS1-13 |
 [13-Oct-2021](https://www.meetup.com/Adelaide-dotNET/events/281088314/) | MassTransit | Taylor Goodall | UniSA City West JS1-13 |
-[8-Sep-2021](https://www.meetup.com/en-AU/Adelaide-dotNET/events/280377800/)  | Blazor and Xamarin Forms | Paul Usher | UniSA City West JS1-13 |
+[8-Sep-2021](https://www.meetup.com/Adelaide-dotNET/events/280377800/)  | Blazor and Xamarin Forms | Paul Usher | UniSA City West JS1-13 |
 [11-Aug-2021](https://www.meetup.com/Adelaide-dotNET/events/279585389/) | .NET Framework Containers | Simon Waight | UniSA City West JS1-13 |
-[14-Jul-2021](https://www.meetup.com/en-AU/Adelaide-dotNET/events/278946503/) | Funky Azure Functions with .NET 5 and 6 | David Gardiner | UniSA City West JS1-13 |
+[14-Jul-2021](https://www.meetup.com/Adelaide-dotNET/events/278946503/) | Funky Azure Functions with .NET 5 and 6 | David Gardiner | UniSA City West JS1-13 |
 9-Jun-2021 | (Cancelled due to ill health) | | UniSA City West JS1-13 |
 [12-May-2021](https://www.meetup.com/Adelaide-dotNET/events/277827657/) | .NET Perf<br>Cryptography 101 | James Turner<br>Robert Boedigheimer | UniSA City West JS1-13 |
 [14-Apr-2021](https://www.meetup.com/Adelaide-dotNET/events/276984046/) | Blazor | Darren Neimke and Sahan Serasinghe | UniSA City West JS3-13A |
