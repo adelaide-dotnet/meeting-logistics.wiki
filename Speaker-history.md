@@ -7,8 +7,7 @@ Unless otherwise mentioned, meetings are 2nd Wednesday of the month, start at 5.
 | Date          | Topic | Speaker | Location |
 | ------------: | ----- | ------- | -------- |
 [14-Dec-2022](https://www.meetup.com/Adelaide-dotNET/events/)  | | | UniSA City West JS5-13 |
-[9-Nov-2022](https://www.meetup.com/Adelaide-dotNET/events/)  | Clean architectures | Simon Holman | UniSA City West JS1-13 |
-[12-Oct-2022](https://www.meetup.com/Adelaide-dotNET/events/)  |  | | UniSA City West JS1-13 |
+[9-Nov-2022](https://www.meetup.com/Adelaide-dotNET/events/)  | Insights into Developing with Blazor | Stephen Nield  | UniSA City West JS1-13 |
 [14-Sep-2022](https://www.meetup.com/adelaide-dotnet/events/288153463/)  | Uno Platform | Nick Randolph | UniSA City West JS1-13 and Online |
 [10-Aug-2022](https://www.meetup.com/adelaide-dotnet/events/287527133/)  | DAPR | Jasim Schluter and Paramesh Gunasekaran | (Online) |
 [13-Jul-2022](https://www.meetup.com/Adelaide-dotNET/events/285736667/) | Build After-party| | UniSA City West JS1-13 |
