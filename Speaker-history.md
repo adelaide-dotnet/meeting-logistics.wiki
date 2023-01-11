@@ -6,7 +6,18 @@ Unless otherwise mentioned, meetings are 2nd Wednesday of the month, start at 5.
 
 | Date          | Topic | Speaker | Location |
 | ------------: | ----- | ------- | -------- |
-[14-Dec-2022](https://www.meetup.com/Adelaide-dotNET/events/)  | | | UniSA City West JS5-13 |
+[13-Dec-2023](https://www.meetup.com/Adelaide-dotNET/events/) | | | UniSA City West JS1-13 |
+[8-Nov-2023](https://www.meetup.com/Adelaide-dotNET/events/) | | | UniSA City West JS1-13 |
+[11-Oct-2023](https://www.meetup.com/Adelaide-dotNET/events/) | | | UniSA City West JS1-13 |
+[13-Sep-2023](https://www.meetup.com/Adelaide-dotNET/events/) | | | UniSA City West JS1-13 |
+[9-Aug-2023](https://www.meetup.com/Adelaide-dotNET/events/) | | | UniSA City West JS1-13 |
+[12-Jul-2023](https://www.meetup.com/Adelaide-dotNET/events/) | | | UniSA City West JS1-13 |
+[14-Jun-2023](https://www.meetup.com/Adelaide-dotNET/events/) | | | UniSA City West JS1-13 |
+[10-May-2023](https://www.meetup.com/Adelaide-dotNET/events/) | | | UniSA City West JS1-13 |
+[12-Apr-2023](https://www.meetup.com/Adelaide-dotNET/events/) | | | Room TBC |
+[8-Mar-2023](https://www.meetup.com/Adelaide-dotNET/events/) | | | UniSA City West JS1-13 |
+[8-Feb-2023](https://www.meetup.com/en-AU/adelaide-dotnet/events/290867786/) | How do I get rid of my ifs | Calvin Hong | UniSA City West JS1-13 |
+[14-Dec-2022](https://www.meetup.com/Adelaide-dotNET/events/)  | Rescheduled to Feb 2023 | | |
 [9-Nov-2022](https://www.meetup.com/Adelaide-dotNET/events/)  | Insights into Developing with Blazor | Stephen Nield  | UniSA City West JS1-13 |
 [14-Sep-2022](https://www.meetup.com/adelaide-dotnet/events/288153463/)  | Uno Platform | Nick Randolph | UniSA City West JS1-13 and Online |
 [10-Aug-2022](https://www.meetup.com/adelaide-dotnet/events/287527133/)  | DAPR | Jasim Schluter and Paramesh Gunasekaran | (Online) |
