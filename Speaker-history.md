@@ -1,6 +1,6 @@
 Past and planned speakers.
 
-Unless otherwise mentioned, meetings are 2nd Wednesday of the month, start at 5.30pm, with first speaker starting at 6pm.
+Unless otherwise mentioned, meetings are 2nd Wednesday of the month, start at 5.30pm [Adelaide time](https://www.timeanddate.com/worldclock/australia/adelaide), with first speaker starting around 6pm.
 
 *Where possible we meet in-person, but will be monitoring the latest [South Australian COVID-19 restrictions](https://www.covid-19.sa.gov.au/restrictions-and-responsibilities/activities-and-gatherings). We do have the ability to run meetings virtually if in-person is not possible*
 
