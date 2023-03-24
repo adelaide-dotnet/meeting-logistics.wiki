@@ -12,8 +12,8 @@ Unless otherwise mentioned, meetings are 2nd Wednesday of the month, start at 5.
 [13-Sep-2023](https://www.meetup.com/Adelaide-dotNET/events/) | | | UniSA City West JS1-13 |
 [9-Aug-2023](https://www.meetup.com/Adelaide-dotNET/events/) | | | UniSA City West JS1-13 |
 [12-Jul-2023](https://www.meetup.com/Adelaide-dotNET/events/) | | | UniSA City West JS1-13 |
-[14-Jun-2023](https://www.meetup.com/Adelaide-dotNET/events/) | | | UniSA City West JS1-13 |
-[10-May-2023](https://www.meetup.com/Adelaide-dotNET/events/) | .NET and AWS | [Derek Bingham](https://www.linkedin.com/in/ACoAAAMVDakBNzhz8lDIqYKUsVathVRpnzOSvgI) | UniSA City West JS1-13 |
+[14-Jun-2023](https://www.meetup.com/Adelaide-dotNET/events/) | .NET and AWS | [Derek Bingham](https://www.linkedin.com/in/ACoAAAMVDakBNzhz8lDIqYKUsVathVRpnzOSvgI) | UniSA City West JS1-13 |
+[10-May-2023](https://www.meetup.com/Adelaide-dotNET/events/) | | | UniSA City West JS1-13 |
 [12-Apr-2023](https://www.meetup.com/Adelaide-dotNET/events/) | | David Wengier | Room TBC |
 [8-Mar-2023](https://www.meetup.com/Adelaide-dotNET/events/) | Are we really doing XAML the right way? | Matt Lacey | UniSA City West JS1-13 |
 [8-Feb-2023](https://www.meetup.com/en-AU/adelaide-dotnet/events/290867786/) | How do I get rid of my ifs | Calvin Hong | UniSA City West JS1-13 |
