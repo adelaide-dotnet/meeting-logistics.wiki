@@ -11,7 +11,7 @@ Unless otherwise mentioned, meetings are 2nd Wednesday of the month, start at 5.
 [11-Oct-2023](https://www.meetup.com/Adelaide-dotNET/events/) | | | UniSA City West JS1-13 |
 [13-Sep-2023](https://www.meetup.com/Adelaide-dotNET/events/) | | | UniSA City West JS1-13 |
 [9-Aug-2023](https://www.meetup.com/Adelaide-dotNET/events/) | | James Chapman-Smith and Donald Urquhart | UniSA City West JS1-13 |
-[12-Jul-2023](https://www.meetup.com/Adelaide-dotNET/events/) | | | UniSA City West JS1-13 |
+[12-Jul-2023](https://www.meetup.com/Adelaide-dotNET/events/) | ChatGPT Client with Blazor, GraphQL, .NET and Azure OpenAI Service | John Merchant | UniSA City West JS1-13 |
 [14-Jun-2023](https://www.meetup.com/Adelaide-dotNET/events/) | .NET and AWS | [Derek Bingham](https://www.linkedin.com/in/ACoAAAMVDakBNzhz8lDIqYKUsVathVRpnzOSvgI) | UniSA City West JS1-13 |
 [10-May-2023](https://www.meetup.com/adelaide-dotnet/events/293295381/) | Moving Beyond RESTful: Why gRPC should be your next choice for .NET API services | Andy Li | UniSA City West JS1-13 |
 [12-Apr-2023](https://www.meetup.com/Adelaide-dotNET/events/292349713) | How does Hot Reload even work | David Wengier | UniSA City West JS3-13A |
