@@ -10,7 +10,7 @@ Unless otherwise mentioned, meetings are 2nd Wednesday of the month, start at 5.
 [8-Nov-2023](https://www.meetup.com/Adelaide-dotNET/events/) | | | UniSA City West JS1-13 |
 [11-Oct-2023](https://www.meetup.com/Adelaide-dotNET/events/) | | | UniSA City West JS1-13 |
 [13-Sep-2023](https://www.meetup.com/Adelaide-dotNET/events/) | | | UniSA City West JS1-13 |
-[9-Aug-2023](https://www.meetup.com/Adelaide-dotNET/events/) | | | UniSA City West JS1-13 |
+[9-Aug-2023](https://www.meetup.com/Adelaide-dotNET/events/) | | James Chapman-Smith and Donald Urquhart | UniSA City West JS1-13 |
 [12-Jul-2023](https://www.meetup.com/Adelaide-dotNET/events/) | | | UniSA City West JS1-13 |
 [14-Jun-2023](https://www.meetup.com/Adelaide-dotNET/events/) | .NET and AWS | [Derek Bingham](https://www.linkedin.com/in/ACoAAAMVDakBNzhz8lDIqYKUsVathVRpnzOSvgI) | UniSA City West JS1-13 |
 [10-May-2023](https://www.meetup.com/adelaide-dotnet/events/293295381/) | Moving Beyond RESTful: Why gRPC should be your next choice for .NET API services | Andy Li | UniSA City West JS1-13 |
