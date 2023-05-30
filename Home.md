@@ -1,6 +1,17 @@
 # Welcome to the Adelaide .NET User Group meeting logistics wiki!
 
 [Speaker history](Speaker-history)
+
+## Roles
+
+- Speaker coordinator
+- Social media
+- Room preparation
+- Meeting host
+- Stream producer
+- Video/audio editor
+- Pizza contact
+
 ## Pre-meeting
 
 ### Annually
