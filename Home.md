@@ -31,8 +31,8 @@ Welcome to the Adelaide .NET User Group meeting logistics wiki
   - Posting to [Facebook](https://www.facebook.com/AdlDNUG)
   - Posting to [LinkedIn Page](https://www.linkedin.com/company/adelaide-dotnet-user-group) and [Group](https://www.linkedin.com/groups/4244204/)
   - Post to [Mastodon](https://dotnet.social/@adnug)
-  - Posting to .NET Foundation Virtual events (if we have enough notice)
-- Send out monthly email newsletter
+  - Post to [.NET Foundation Virtual events](https://forms.microsoft.com/Pages/ResponsePage.aspx?id=3G8HFsH8FUqxyjLJolWQDu3r3uMrwH1HjiQupxbALB5UODc4UllaTjQ2MzkzMjlRR1RYMjBMMTJHNy4u) (if we have enough notice)
+- Send out monthly email newsletter (via Meetup site and Mailchimp list)
 - Liaise with Simon to create video promo of speaker
 - Let Simon know estimated attendance for pizza order
 
