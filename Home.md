@@ -60,9 +60,3 @@ Time | Action
 
 - Edit and publish video recording of presentation to YouTube channel
 - Edit and publish audio recording of presentation to archive.org (and update podcast feed)
-
-## Venues
-
-* [[Marcellina]]
-* [[Microsoft Adelaide]]
-* [[UniSA City West BH3-11]]
