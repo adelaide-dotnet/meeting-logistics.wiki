@@ -16,10 +16,10 @@
 
 - Posting meeting info to Meetup.com
   - Create Teams event (for virtual attendees)
-  - Posting to Twitter
-  - Posting to Facebook
-  - Posting to LinkedIn Page and Group
-  - Post to Mastodon
+  - Posting to [Twitter](https://twitter.com/AdlDNUG)
+  - Posting to [Facebook](https://www.facebook.com/AdlDNUG)
+  - Posting to [LinkedIn Page](https://www.linkedin.com/company/adelaide-dotnet-user-group) and [Group](https://www.linkedin.com/groups/4244204/)
+  - Post to [Mastodon](https://dotnet.social/@adnug)
   - Posting to .NET Foundation Virtual events (if we have enough notice)
 - Send out monthly email newsletter
 - Liaise with Simon to create video promo of speaker
