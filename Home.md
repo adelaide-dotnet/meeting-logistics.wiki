@@ -1,33 +1,67 @@
-Welcome to the Adelaide .NET User Group meeting logistics wiki!
+# Welcome to the Adelaide .NET User Group meeting logistics wiki!
 
 [Speaker history](Speaker-history)
-# Pre-meeting
+## Pre-meeting
 
-## Day before
+### Annually
 
-* Buy paper plates, plastic cups, and bottled water/soft drinks
-* Put drinks in fridge to cool overnight
+- Book rooms/venue for following year
+- Coordinate with sponsors to cover costs
+
+### Ongoing
+
+- Book speakers
+
+### Weeks before
+
+- Posting meeting info to Meetup.com
+  - Create Teams event (for virtual attendees)
+  - Posting to Twitter
+  - Posting to Facebook
+  - Posting to LinkedIn Page and Group
+  - Post to Mastodon
+  - Posting to .NET Foundation Virtual events (if we have enough notice)
+- Send out monthly email newsletter
+- Liaise with Simon to create video promo of speaker
+- Let Simon know estimated attendance for pizza order
+
+### Day before
+
+- Make sure we have serviettes (paper plates?)
 * Prepare and update 'welcome' PowerPoint slides
+* Check Wireless GO II transmitters are fully charged and empty
 
-# Hours before
-* Print out name tags
+## Meeting outline
 
-# Meeting outline
+- Put up direction signs
+- Check A/V works correctly.
+  - Plug in Wireless GO II receiver and turn on (hold down large power button for about 3 seconds)
+  - Connect lapel mics to transmitters
+  - Ensure Teams is using Wireless GO II as microphone
+  - Ensure Teams is using LifeCam Studio as video
+  - Turn on microphone transmitters (hold down button for about 5 seconds)
+    - Two blue lights indicate it is on and connected to receiver
+  - Do a Teams test call to confirm both mics work correctly
+- Check speaker's laptop works with A/V setup
+- Set out table(s) for pizza
+- Start live stream /recording
+- Welcome and notices
+- Introduce / handover to speaker
 
 Time | Action
 -----|-------
-5.00pm | (or earlier) Arrive and set up room. <br>Put up direction signs if appropriate.
-5.10pm | Plug in laptop, microphone, test audio levels with Audacity
-5.30pm | Welcome. Introduce yourself, coming events
-5.40pm | What's New
-6.00pm | Introduce guest speaker. Presentation begins
-7.00pm | Presentation ends
-7.05pm | Pizza/food 
-7.20pm | Prize draws
+5.30pm | Start recording / Welcome, Introduce yourself, What's New, coming events
+5.45pm | Introduce guest speaker. Presentation begins
+6.45pm | Presentation ends, Q&A, Pizza!
 7.30pm | (Optional) Second presentation begins
 8.30pm | (Optional) Second presentation ends
 
-# Venues
+## Post-meeting
+
+- Edit and publish video recording of presentation to YouTube channel
+- Edit and publish audio recording of presentation to archive.org (and update podcast feed)
+
+## Venues
 
 * [[Marcellina]]
 * [[Microsoft Adelaide]]
