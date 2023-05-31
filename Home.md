@@ -22,6 +22,7 @@ Welcome to the Adelaide .NET User Group meeting logistics wiki
 ### Ongoing
 
 - Book speakers
+- Negotiate swag/giveaways/prizes
 
 ### Weeks before
 
