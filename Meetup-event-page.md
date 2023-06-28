@@ -6,6 +6,16 @@ eg. "Awesome .NET Tips, with David Gardiner"
 
 Sometimes you might need to edit it a bit if the suggested title is too long for Meetup (eg. by dropping the speaker name)
 
+## Date and time
+
+2nd Wednesday and 5.30pm
+
+Duration usually 2 hours (to allow for pizza etc)
+
+## Feature photo
+
+Take the first PowerPoint slide and export that as a JPEG
+
 ## Description
 
 Start with "An in-person and online event!"
