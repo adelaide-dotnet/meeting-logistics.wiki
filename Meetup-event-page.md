@@ -1,3 +1,5 @@
+To save effort, go to the last meetup event, click on **Manage**, then **Copy Event**
+
 ## Title
 
 Usually follow the format "Talk title, with Presenter Name"
@@ -14,7 +16,15 @@ Duration usually 2 hours (to allow for pizza etc)
 
 ## Feature photo
 
-Take the first PowerPoint slide and export that as a JPEG
+Take the first PowerPoint slide and export that as a JPEG.
+
+1. Open PowerPoint and load the "Welcome - yyyymm.pptx" file
+2. Have the title (first) slide selected
+3. Go to **File**, **Export**, **Change File Type**, **JPEG File Interchange Format** and **Save As**
+4. Click on on the file name
+5. At the **Which slides do you want to export** prompt, select **Just this one**
+
+You should now have a "Welcome - yyyymm.jpg" file that you can upload
 
 ## Description
 
