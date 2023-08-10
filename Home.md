@@ -42,6 +42,10 @@ Welcome to the Adelaide .NET User Group meeting logistics wiki
 - Make sure we have serviettes (paper plates?)
 * Prepare and update 'welcome' PowerPoint slides
 * Check Wireless GO II transmitters are fully charged and empty
+  - Confirm transmitters are configured to record always. eg. settings are:
+
+![image](https://github.com/adelaide-dotnet/meeting-logistics/assets/384747/ccb6c282-862e-4887-9e06-581d49201e6f)
+
 
 ## Meeting outline
 
