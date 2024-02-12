@@ -18,9 +18,9 @@ Unless otherwise mentioned, meetings are 2nd Wednesday of the month, start at 5.
 [14-Feb-2024](https://www.meetup.com/adelaide-dotnet/events/298685906/) | .NET 8 Lightning talks | Ryan Rowston,<br>John Merchant,<br> and David Gardiner | UniSA City West JS1-13 |
 [13-Dec-2023](https://www.meetup.com/adelaide-dotnet/events/296822252/) | Down the Oregon Trail with Functional C# | Simon J. Painter | UniSA City West JS1-13 |
 8-Nov-2023 | No meeting due to DDD Adelaide | | |
-[11-Oct-2023](https://www.meetup.com/Adelaide-dotNET/events/) | | Scott Cabot | UniSA City West JS1-13 |
-[13-Sep-2023](https://www.meetup.com/Adelaide-dotNET/events/) | | James Chapman-Smith and Donald Urquhart | UniSA City West JS1-13 |
-[9-Aug-2023](https://www.meetup.com/Adelaide-dotNET/events/) | | | UniSA City West JS1-13 |
+[11-Oct-2023](https://www.meetup.com/Adelaide-dotNET/events/) | Source Generators: Spending hours to automate what takes minutes to write | Scott Cabot | UniSA City West JS1-13 |
+[13-Sep-2023](https://www.meetup.com/Adelaide-dotNET/events/) | Revolutionizing Online Retail with Blazor | James Chapman-Smith and Donald Urquhart | UniSA City West JS1-13 |
+[9-Aug-2023](https://www.meetup.com/adelaide-dotnet/events/295024024/) | Managing granular authorisation in .NET | Ryan Rowston | UniSA City West JS1-13 |
 [12-Jul-2023](https://www.meetup.com/adelaide-dotnet/events/294446418/) | ChatGPT Client with Blazor, GraphQL, .NET and Azure OpenAI Service | John Merchant | UniSA City West JS1-13 |
 [14-Jun-2023](https://www.meetup.com/Adelaide-dotNET/events/) | .NET and AWS | [Derek Bingham](https://www.linkedin.com/in/ACoAAAMVDakBNzhz8lDIqYKUsVathVRpnzOSvgI) | UniSA City West JS1-13 |
 [10-May-2023](https://www.meetup.com/adelaide-dotnet/events/293295381/) | Moving Beyond RESTful: Why gRPC should be your next choice for .NET API services | Andy Li | UniSA City West JS1-13 |
