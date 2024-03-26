@@ -14,7 +14,7 @@ Unless otherwise mentioned, meetings are 2nd Wednesday of the month, start at 5.
 [12-Jun-2024](https://www.meetup.com/Adelaide-dotNET/events/) | | | UniSA City West JS1-13 |
 [8-May-2024](https://www.meetup.com/Adelaide-dotNET/events/) | TBA | Ben Smit and Matt (Teamgage) | UniSA City West JS1-13 |
 [10-Apr-2024](https://www.meetup.com/Adelaide-dotNET/events/) | TBA | Sam Fernando | UniSA City West JS3-13A |
-[13-Mar-2024](https://www.meetup.com/Adelaide-dotNET/events/) | | | UniSA City West JS1-13 |
+[13-Mar-2024](https://www.meetup.com/adelaide-dotnet/events/299606201/) | Connectivity for IoT devices anywhere in the world | Bryn Lewis | UniSA City West JS1-13 |
 [14-Feb-2024](https://www.meetup.com/adelaide-dotnet/events/298685906/) | .NET 8 Lightning talks | Ryan Rowston,<br>John Merchant,<br> and David Gardiner | UniSA City West JS1-13 |
 [13-Dec-2023](https://www.meetup.com/adelaide-dotnet/events/296822252/) | Down the Oregon Trail with Functional C# | Simon J. Painter | UniSA City West JS1-13 |
 8-Nov-2023 | No meeting due to DDD Adelaide | | |
