@@ -10,7 +10,7 @@ Unless otherwise mentioned, meetings are 2nd Wednesday of the month, start at 5.
 [9-Oct-2024](https://www.meetup.com/Adelaide-dotNET/events/) | | | UniSA City West JS1-13 |
 [11-Sep-2024](https://www.meetup.com/Adelaide-dotNET/events/) | | | UniSA City West JS1-13 |
 [14-Aug-2024](https://www.meetup.com/Adelaide-dotNET/events/) | | | UniSA City West JS1-13 |
-[10-Jul-2024](https://www.meetup.com/Adelaide-dotNET/events/) | | | UniSA City West JS1-13 |
+[10-Jul-2024](https://www.meetup.com/Adelaide-dotNET/events/) | Copilot TBA | Daniel Brown| UniSA City West JS1-13 |
 [12-Jun-2024](https://www.meetup.com/Adelaide-dotNET/events/) | | | UniSA City West JS1-13 |
 [8-May-2024](https://www.meetup.com/Adelaide-dotNET/events/) | TBA | Ben Smit and Matt (Teamgage) | UniSA City West JS1-13 |
 [10-Apr-2024](https://www.meetup.com/en-AU/adelaide-dotnet/events/300044218/) | Boosting Developer Experience | Sam Fernando | UniSA City West JS3-13A |
