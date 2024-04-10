@@ -67,9 +67,10 @@ Welcome to the Adelaide .NET User Group meeting logistics wiki
 
 Time | Action
 -----|-------
-5.30pm | Start recording / Welcome, Introduce yourself, What's New, coming events
-5.45pm | Introduce guest speaker. Presentation begins
-6.45pm | Presentation ends, Q&A, Pizza!
+5.30pm | Pizza. Start live stream with 'we start in 30mins slide'
+6.00pm | Start recording / Welcome, Introduce yourself, What's New, coming events
+6.15pm | Introduce guest speaker. Presentation begins
+7.15pm | Presentation ends, Q&A
 7.30pm | (Optional) Second presentation begins
 8.30pm | (Optional) Second presentation ends
 
