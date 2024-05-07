@@ -28,6 +28,7 @@ Welcome to the Adelaide .NET User Group meeting logistics wiki
 
 - Posting meeting info to Meetup.com
   - Create Teams event (for virtual attendees)
+  - Posting to HeapsGoodDev #events and #meetup-dotnet channels
   - Posting to [Twitter](https://twitter.com/AdlDNUG)
   - Posting to [Facebook](https://www.facebook.com/AdlDNUG)
   - Posting to [LinkedIn Page](https://www.linkedin.com/company/adelaide-dotnet-user-group) and [Group](https://www.linkedin.com/groups/4244204/)
