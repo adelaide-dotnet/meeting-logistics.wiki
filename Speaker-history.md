@@ -11,7 +11,7 @@ Unless otherwise mentioned, meetings are 2nd Wednesday of the month, start at 5.
 [11-Sep-2024](https://www.meetup.com/Adelaide-dotNET/events/) | | | UniSA City West JS1-13 |
 [14-Aug-2024](https://www.meetup.com/Adelaide-dotNET/events/) | | | UniSA City West JS1-13 |
 [10-Jul-2024](https://www.meetup.com/Adelaide-dotNET/events/) | Copilot TBA | Daniel Brown| UniSA City West JS1-13 |
-[12-Jun-2024](https://www.meetup.com/Adelaide-dotNET/events/) | | [Speaker UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=ADNUG+June+2024&iso=20240612T18&p1=5&ah=1)| UniSA City West JS1-13 |
+[12-Jun-2024](https://www.meetup.com/en-AU/adelaide-dotnet/events/301055529/) | Harnessing the Power of OpenTelemetry: Adding Observability to Any Microservices Environment | Glenn Versweyveld [Speaker UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=ADNUG+June+2024&iso=20240612T18&p1=5&ah=1)| UniSA City West JS1-13 |
 [8-May-2024](https://www.meetup.com/adelaide-dotnet/events/300491035/) | Building apps for Microsoft Teams | Ben Smit and Matt (Teamgage) | UniSA City West JS1-13 |
 [10-Apr-2024](https://www.meetup.com/en-AU/adelaide-dotnet/events/300044218/) | Boosting Developer Experience | Sam Fernando | UniSA City West JS3-13A |
 [13-Mar-2024](https://www.meetup.com/adelaide-dotnet/events/299606201/) | Connectivity for IoT devices anywhere in the world | Bryn Lewis | UniSA City West JS1-13 |
