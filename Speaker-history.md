@@ -7,7 +7,7 @@ Unless otherwise mentioned, meetings are 2nd Wednesday of the month, start at 5.
 | ------------: | ----- | ------- | -------- |
 [11-Dec-2024](https://www.meetup.com/Adelaide-dotNET/events/) | | | UniSA City West JS1-13 |
 [13-Nov-2024](https://www.meetup.com/Adelaide-dotNET/events/) | SpecFlow | Stephen and Richard | UniSA City West JS1-13 |
-[9-Oct-2024](https://www.meetup.com/Adelaide-dotNET/events/) | | | UniSA City West JS1-13 |
+[9-Oct-2024](https://www.meetup.com/Adelaide-dotNET/events/) | | Calvin Fong | UniSA City West JS1-13 |
 [11-Sep-2024](https://www.meetup.com/Adelaide-dotNET/events/) | | Roger Noble | UniSA City West JS1-13 |
 [14-Aug-2024](https://www.meetup.com/Adelaide-dotNET/events/) | Lightning SecTalks? | | UniSA City West JS1-13 |
 [10-Jul-2024](https://www.meetup.com/Adelaide-dotNET/events/) | Copilot TBA | Daniel Brown| UniSA City West JS1-13 |
