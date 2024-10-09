@@ -7,8 +7,8 @@ Unless otherwise mentioned, meetings are 2nd Wednesday of the month, start at 5.
 | ------------: | ----- | ------- | -------- |
 [11-Dec-2024](https://www.meetup.com/Adelaide-dotNET/events/) | | | UniSA City West JS1-13 |
 [13-Nov-2024](https://www.meetup.com/Adelaide-dotNET/events/) | SpecFlow | Stephen and Richard | UniSA City West JS1-13 |
-[9-Oct-2024](https://www.meetup.com/Adelaide-dotNET/events/) | Lightning SecTalks | [Speaker UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=ADNUG+August+2024&iso=20240814T18&p1=5&ah=1&am=30) | UniSA City West JS1-13 |
-[11-Sep-2024](https://www.meetup.com/Adelaide-dotNET/events/) | | Roger Noble | UniSA City West JS1-13 |
+[9-Oct-2024](https://www.meetup.com/adelaide-dotnet/events/303619398) | Lightning SecTalks | Rob Bos, Josh Young, Luke Smith [Speaker UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=ADNUG+August+2024&iso=20240814T18&p1=5&ah=1&am=30) | UniSA City West JS1-13 |
+[11-Sep-2024](https://www.meetup.com/adelaide-dotnet/events/303049329) | 10 tips and tricks for GitHub Actions and Azure DevOps| David Gardiner | UniSA City West JS1-13 |
 [14-Aug-2024](https://www.meetup.com/adelaide-dotnet/events/302546578/) | The different ways you can join your code together | Calvin Fong | UniSA City West JS1-13 |
 [10-Jul-2024](https://www.meetup.com/adelaide-dotnet/events/301848922/) | Extending Microsoft Copilot with .NET | Daniel Brown| UniSA City West JS1-13 |
 [12-Jun-2024](https://www.meetup.com/en-AU/adelaide-dotnet/events/301055529/) | Harnessing the Power of OpenTelemetry: Adding Observability to Any Microservices Environment | Glenn Versweyveld [Speaker UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=ADNUG+June+2024&iso=20240612T18&p1=5&ah=1)| UniSA City West JS1-13 |
