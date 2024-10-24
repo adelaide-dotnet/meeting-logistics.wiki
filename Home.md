@@ -16,7 +16,7 @@ Welcome to the Adelaide .NET User Group meeting logistics wiki
 
 ### Annually
 
-- Book rooms/venue for following year
+- Book rooms/venue for following year (around November)
 - Coordinate with sponsors to cover costs
 
 ### Ongoing
@@ -27,21 +27,22 @@ Welcome to the Adelaide .NET User Group meeting logistics wiki
 ### Weeks before
 
 - Posting meeting info to Meetup.com
-  - Create Teams event (for virtual attendees)
-  - Posting to HeapsGoodDev #events and #meetup-dotnet channels
-  - Posting to [Twitter](https://twitter.com/AdlDNUG)
-  - Posting to [Facebook](https://www.facebook.com/AdlDNUG)
-  - Posting to [LinkedIn Page](https://www.linkedin.com/company/adelaide-dotnet-user-group) and [Group](https://www.linkedin.com/groups/4244204/)
+  - Create YouTube Live Stream (Or Teams event if speaker is remote)
+  - Post to HeapsGoodDev Slack #events and #meetup-dotnet channels
+  - Post to [Twitter](https://twitter.com/AdlDNUG)
+  - Post to [Facebook](https://www.facebook.com/AdlDNUG)
+  - Post to [LinkedIn Page](https://www.linkedin.com/company/adelaide-dotnet-user-group)
+  - Post to [LinkedIn Group](https://www.linkedin.com/groups/4244204/)
   - Post to [Mastodon](https://dotnet.social/@adnug)
   - Post to [.NET Foundation Virtual events](https://forms.microsoft.com/Pages/ResponsePage.aspx?id=3G8HFsH8FUqxyjLJolWQDu3r3uMrwH1HjiQupxbALB5UODc4UllaTjQ2MzkzMjlRR1RYMjBMMTJHNy4u) (if we have enough notice)
   - Post to [Microsoft Tech Communities](https://techcommunity.microsoft.com/t5/custom/page/page-id/mtc-event-add?boardId=CommunityEventsList&WT.mc_id=DOP-MVP-5001655)
+  - David to create event on Microsoft MVP site.
 - Send out monthly email newsletter (via Meetup site and Mailchimp list)
 - Liaise with Simon to create video promo of speaker
-- Let Simon know estimated attendance for pizza order
 
 ### Day before
 
-- Make sure we have serviettes (paper plates?)
+- Make sure we have serviettes, paper plates, cups
 * Prepare and update 'welcome' PowerPoint slides
 * Check Wireless GO II transmitters are fully charged and empty
   - Confirm transmitters are configured to record always. eg. settings are:
@@ -55,11 +56,12 @@ Welcome to the Adelaide .NET User Group meeting logistics wiki
 - Check A/V works correctly.
   - Plug in Wireless GO II receiver and turn on (hold down large power button for about 3 seconds)
   - Connect lapel mics to transmitters
-  - Ensure Teams is using Wireless GO II as microphone
-  - Ensure Teams is using LifeCam Studio as video
+  - For in-person speakers, use OBS Studio
+  - For remote speaker, use Microsoft Teams
+    - Ensure Teams is using Wireless GO II as microphone
+    - Ensure Teams is using LifeCam Studio as video
   - Turn on microphone transmitters (hold down button for about 5 seconds)
     - Two blue lights indicate it is on and connected to receiver
-  - Do a Teams test call to confirm both mics work correctly
 - Check speaker's laptop works with A/V setup
 - Set out table(s) for pizza
 - Start live stream /recording
