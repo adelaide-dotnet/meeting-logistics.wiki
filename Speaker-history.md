@@ -4,17 +4,11 @@ Unless otherwise mentioned, meetings are 2nd Wednesday of the month, start at 5.
 
 | Date          | Topic | Speaker | Location |
 | ------------: | ----- | ------- | -------- |
-| [12-Feb-2025](https://www.meetup.com/Adelaide-dotNET/events/) | | | Room TBC |
-| [12-Mar-2025](https://www.meetup.com/Adelaide-dotNET/events/) | | | Room TBC |
-| [9-Apr-2025](https://www.meetup.com/Adelaide-dotNET/events/) | | | Room TBC |
-| [14-May-2025](https://www.meetup.com/Adelaide-dotNET/events/) | | | Room TBC |
-| [11-Jun-2025](https://www.meetup.com/Adelaide-dotNET/events/) | | | Room TBC |
-| [9-Jul-2025](https://www.meetup.com/Adelaide-dotNET/events/) | | | Room TBC |
-| [13-Aug-2025](https://www.meetup.com/Adelaide-dotNET/events/) | | | Room TBC |
-| [10-Sep-2025](https://www.meetup.com/Adelaide-dotNET/events/) | | | Room TBC |
-| [8-Oct-2025](https://www.meetup.com/Adelaide-dotNET/events/) | | | Room TBC |
-| [12-Nov-2025](https://www.meetup.com/Adelaide-dotNET/events/) | | | Room TBC |
-| [10-Dec-2025](https://www.meetup.com/Adelaide-dotNET/events/) | | | Room TBC |
+| [12-Nov-2025](https://www.meetup.com/Adelaide-dotNET/events/) | | | UniSA City West JS1-13 |
+| [10-Sep-2025](https://www.meetup.com/Adelaide-dotNET/events/) | | | UniSA City West JS1-13 |
+| [9-Jul-2025](https://www.meetup.com/Adelaide-dotNET/events/) | | | UniSA City West JS1-13 |
+| [14-May-2025](https://www.meetup.com/Adelaide-dotNET/events/) | | | UniSA City West JS1-13 |
+| [12-Mar-2025](https://www.meetup.com/Adelaide-dotNET/events/) | | | UniSA City West JS1-13 |
 | [11-Dec-2024](https://www.meetup.com/Adelaide-dotNET/events/) | | | UniSA City West JS1-13 |
 | [13-Nov-2024](https://www.meetup.com/Adelaide-dotNET/events/) | SpecFlow | Stephen and Richard | UniSA City West JS1-13 |
 | [9-Oct-2024](https://www.meetup.com/adelaide-dotnet/events/303619398) | Lightning SecTalks | Rob Bos, Josh Young, Luke Smith [Speaker UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=ADNUG+August+2024&iso=20240814T18&p1=5&ah=1&am=30) | UniSA City West HH4-08 |
