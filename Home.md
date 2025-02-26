@@ -29,7 +29,7 @@ Welcome to the Adelaide .NET User Group meeting logistics wiki
 - Posting meeting info to Meetup.com
   - Create YouTube Live Stream (Or Teams event if speaker is remote)
   - Post to HeapsGoodDev Slack #events and #meetup-dotnet channels
-  - Post to [Twitter](https://twitter.com/AdlDNUG)
+  - Post to [Bluesky](https://bsky.app/profile/adnug.bsky.social)
   - Post to [Facebook](https://www.facebook.com/AdlDNUG)
   - Post to [LinkedIn Page](https://www.linkedin.com/company/adelaide-dotnet-user-group)
   - Post to [LinkedIn Group](https://www.linkedin.com/groups/4244204/)
