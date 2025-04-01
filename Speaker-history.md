@@ -52,8 +52,8 @@ Unless otherwise mentioned, meetings are 2nd Wednesday of the month, start at 5.
 | [10-Mar-2021](https://www.meetup.com/Adelaide-dotNET/events/276390975/) | Azure Managed Services Identity, Logic Apps and Functions | Bill Chesnut | UniSA City | West JS1-13 |
 | [10-Feb-2021](https://www.meetup.com/en-AU/Adelaide-dotNET/events/275997736) | FIDO Authentication | Jack Ni | UniSA City West JS3-13A |
 | [9-Dec-2020](https://www.meetup.com/en-AU/Adelaide-dotNET/events/274054622/)  | Databases in the Microservices World | Rob Richardson | Online (Lunch) |
-| [11-Nov-2020](https://www.meetup.com/en-AU/Adelaide-dotNET/events/273922079/) | Lightning talks | Tim Covark, Matt Astachnowicz, Ben Laan| Online (Evening) |
-| [14-Oct-2020](https://www.meetup.com/en-AU/Adelaide-dotNET/events/273153910/) | C# Source Generators - Write code that writes code | David Wengier | Online | (Lunch) |
+| [11-Nov-2020](https://www.meetup.com/en-AU/Adelaide-dotNET/events/273922079/) | Lightning talks | Tim Covark, Matt Astachnowicz, Ben Laan | Online (Evening) |
+| [14-Oct-2020](https://www.meetup.com/en-AU/Adelaide-dotNET/events/273153910/) | C# Source Generators - Write code that writes code | David Wengier | Online (Lunch) |
 | [9-Sep-2020](https://www.meetup.com/Adelaide-dotNET/events/272666555/) | Harder, Better, Faster, Stronger Builds | David Gardiner [Speaker UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=Meeting&iso=20200909T1800&p1=5&ah=1) | Online (Lunch) |
 | [12-Aug-2020](https://www.meetup.com/Adelaide-dotNET/events/271828463/) | Make the Web Faster!| Robert Boedigheimer [Speaker UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=Meeting&iso=20200812T12&p1=5&ah=1&am=30) | Online (Lunch) |
 | [8-Jul-2020](https://www.meetup.com/Adelaide-dotNET/events/271620230/) | Ethics In A World of Ever-Growing AI | Bronwen Zande [Speaker UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=Meeting&iso=20200708T1800&p1=5&ah=1) | Online (Lunch) |
@@ -65,7 +65,7 @@ Unless otherwise mentioned, meetings are 2nd Wednesday of the month, start at 5.
 | Jan 2020 | Christmas break | | |
 | Dec 2019 | Christmas break | | |
 | [13‑Nov‑2019](https://www.meetup.com/Adelaide-dotNET/events/265896189/) | Git tips<br>.NET Core 3 Publishing | Brad Bow<br>David Gardiner | BH3‑11 |
-| [9‑Oct‑2019](https://www.meetup.com/Adelaide-dotNET/events/263709749/) | Pragmatic Performance: When to care about perf, and what to do about it | David | |Wengier | BH3‑12<br>(free after 5.30pm)
+| [9‑Oct‑2019](https://www.meetup.com/Adelaide-dotNET/events/263709749/) | Pragmatic Performance: When to care about perf, and what to do about it | David Wengier | BH3‑12<br>(free after 5.30pm)
 | [11‑Sep‑2019](https://www.meetup.com/Adelaide-dotNET/events/264394658/) | Azure Logic App custom connectors | Sam Fernando | BH3‑12<br>(free after 5.30pm) |
 | 14‑Aug‑2019 | Chinafy your apps + Lessons you can steal from China | Adam Cogan | BH3‑12<br>(free after 5.30pm) |
 | 10‑Jul‑2019 | Connect your Desktop Apps with the Microsoft Graph<br>Building a .NET documentation DevOps pipeline | Ming Man Chan<br>Mattias Karlsson | BH3‑11 |
