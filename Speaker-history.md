@@ -15,16 +15,16 @@ Unless otherwise mentioned, meetings are 2nd Wednesday of the month, start at 5.
 | [14-Aug-2024](https://www.meetup.com/adelaide-dotnet/events/302546578/) | The different ways you can join your code together | Calvin Fong | UniSA City West JS1-13 |
 | [10-Jul-2024](https://www.meetup.com/adelaide-dotnet/events/301848922/) | Extending Microsoft Copilot with .NET | Daniel Brown| UniSA City West JS1-13 |
 | [12-Jun-2024](https://www.meetup.com/en-AU/adelaide-dotnet/events/301055529/) | Harnessing the Power of OpenTelemetry: Adding Observability to Any Microservices Environment | Glenn Versweyveld [Speaker UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=ADNUG+June+2024&iso=20240612T18&p1=5&ah=1) | UniSA City West JS1-13 |
-| [8-May-2024](https://www.meetup.com/adelaide-dotnet/events/300491035/) | Building apps for Microsoft Teams | Ben Smit and Matt (Teamgage) | UniSA City West | JS1-13 |
+| [8-May-2024](https://www.meetup.com/adelaide-dotnet/events/300491035/) | Building apps for Microsoft Teams | Ben Smit and Matt (Teamgage) | UniSA City West JS1-13 |
 | [10-Apr-2024](https://www.meetup.com/en-AU/adelaide-dotnet/events/300044218/) | Boosting Developer Experience | Sam Fernando | UniSA City West JS3-13A |
-| [13-Mar-2024](https://www.meetup.com/adelaide-dotnet/events/299606201/) | Connectivity for IoT devices anywhere in the world | Bryn Lewis | UniSA City West | JS1-13 |
-| [14-Feb-2024](https://www.meetup.com/adelaide-dotnet/events/298685906/) | .NET 8 Lightning talks | Ryan Rowston,<br>John Merchant,<br> and David Gardiner | | UniSA City West JS1-13 |
+| [13-Mar-2024](https://www.meetup.com/adelaide-dotnet/events/299606201/) | Connectivity for IoT devices anywhere in the world | Bryn Lewis | UniSA City West JS1-13 |
+| [14-Feb-2024](https://www.meetup.com/adelaide-dotnet/events/298685906/) | .NET 8 Lightning talks | Ryan Rowston,<br>John Merchant,<br> and David Gardiner | UniSA City West JS1-13 |
 | [13-Dec-2023](https://www.meetup.com/adelaide-dotnet/events/296822252/) | Down the Oregon Trail with Functional C# | Simon J. Painter | UniSA City West JS1-13 |
 | 8-Nov-2023 | No meeting due to DDD Adelaide | | |
-| [11-Oct-2023](https://www.meetup.com/Adelaide-dotNET/events/) | Source Generators: Spending hours to automate what takes minutes to write | Scott Cabot | UniSA | City West JS1-13 |
-| [13-Sep-2023](https://www.meetup.com/Adelaide-dotNET/events/) | Revolutionizing Online Retail with Blazor | James Chapman-Smith and Donald Urquhart | UniSA City | West JS1-13 |
+| [11-Oct-2023](https://www.meetup.com/Adelaide-dotNET/events/) | Source Generators: Spending hours to automate what takes minutes to write | Scott Cabot | UniSA City West JS1-13 |
+| [13-Sep-2023](https://www.meetup.com/Adelaide-dotNET/events/) | Revolutionizing Online Retail with Blazor | James Chapman-Smith and Donald Urquhart | UniSA City West JS1-13 |
 | [9-Aug-2023](https://www.meetup.com/adelaide-dotnet/events/295024024/) | Managing granular authorisation in .NET | Ryan Rowston | UniSA City West JS1-13 |
-| [12-Jul-2023](https://www.meetup.com/adelaide-dotnet/events/294446418/) | ChatGPT Client with Blazor, GraphQL, .NET and Azure OpenAI Service | John Merchant | | UniSA City West JS1-13 |
+| [12-Jul-2023](https://www.meetup.com/adelaide-dotnet/events/294446418/) | ChatGPT Client with Blazor, GraphQL, .NET and Azure OpenAI Service | John Merchant | UniSA City West JS1-13 |
 | [14-Jun-2023](https://www.meetup.com/Adelaide-dotNET/events/) | .NET and AWS | [Derek Bingham](https://www.linkedin.com/in/ACoAAAMVDakBNzhz8lDIqYKUsVathVRpnzOSvgI) | UniSA City West JS1-13 |
 | [10-May-2023](https://www.meetup.com/adelaide-dotnet/events/293295381/) | Moving Beyond RESTful: Why gRPC should be your next choice for .NET API services | Andy Li | UniSA City West JS1-13 |
 | [12-Apr-2023](https://www.meetup.com/Adelaide-dotNET/events/292349713) | How does Hot Reload even work | David Wengier | UniSA City West JS3-13A |
@@ -47,9 +47,9 @@ Unless otherwise mentioned, meetings are 2nd Wednesday of the month, start at 5.
 | [11-Aug-2021](https://www.meetup.com/Adelaide-dotNET/events/279585389/) | .NET Framework Containers | Simon Waight | UniSA City West JS1-13 |
 | [14-Jul-2021](https://www.meetup.com/Adelaide-dotNET/events/278946503/) | Funky Azure Functions with .NET 5 and 6 | David Gardiner | UniSA City West JS1-13 |
 | 9-Jun-2021 | (Cancelled due to ill health) | | UniSA City West JS1-13 |
-| [12-May-2021](https://www.meetup.com/Adelaide-dotNET/events/277827657/) | .NET Perf<br>Cryptography 101 | James Turner<br>Robert Boedigheimer | UniSA City West | JS1-13 |
+| [12-May-2021](https://www.meetup.com/Adelaide-dotNET/events/277827657/) | .NET Perf<br>Cryptography 101 | James Turner<br>Robert Boedigheimer | UniSA City West JS1-13 |
 | [14-Apr-2021](https://www.meetup.com/Adelaide-dotNET/events/276984046/) | Blazor | Darren Neimke and Sahan Serasinghe | UniSA City West JS3-13A |
-| [10-Mar-2021](https://www.meetup.com/Adelaide-dotNET/events/276390975/) | Azure Managed Services Identity, Logic Apps and Functions | Bill Chesnut | UniSA City | West JS1-13 |
+| [10-Mar-2021](https://www.meetup.com/Adelaide-dotNET/events/276390975/) | Azure Managed Services Identity, Logic Apps and Functions | Bill Chesnut | UniSA City West JS1-13 |
 | [10-Feb-2021](https://www.meetup.com/en-AU/Adelaide-dotNET/events/275997736) | FIDO Authentication | Jack Ni | UniSA City West JS3-13A |
 | [9-Dec-2020](https://www.meetup.com/en-AU/Adelaide-dotNET/events/274054622/)  | Databases in the Microservices World | Rob Richardson | Online (Lunch) |
 | [11-Nov-2020](https://www.meetup.com/en-AU/Adelaide-dotNET/events/273922079/) | Lightning talks | Tim Covark, Matt Astachnowicz, Ben Laan | Online (Evening) |
@@ -58,19 +58,19 @@ Unless otherwise mentioned, meetings are 2nd Wednesday of the month, start at 5.
 | [12-Aug-2020](https://www.meetup.com/Adelaide-dotNET/events/271828463/) | Make the Web Faster!| Robert Boedigheimer [Speaker UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=Meeting&iso=20200812T12&p1=5&ah=1&am=30) | Online (Lunch) |
 | [8-Jul-2020](https://www.meetup.com/Adelaide-dotNET/events/271620230/) | Ethics In A World of Ever-Growing AI | Bronwen Zande [Speaker UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=Meeting&iso=20200708T1800&p1=5&ah=1) | Online (Lunch) |
 | [10-Jun-2020](https://www.meetup.com/Adelaide-dotNET/events/270718564) | Vue to a skill | Shawn Wildermuth [Speaker UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=Meeting&iso=20200610T1200&p1=5&ah=1) | Online (Lunch) |
-| [13-May-2020]()| Using the Compiler API in Real-World Scenarios | Jason Bock [Speaker UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=Meeting&iso=20200513T1830&p1=5&ah=1) | Online |
-| [8-Apr-2020]()  | Learn Authentication The Hard Way  | Andrew Best [Speaker UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=Meeting&iso=20200408T1830&p1=5&ah=1) | Online |
+| [13-May-2020](https://www.meetup.com/adelaide-dotnet/events/270051760/)| Using the Compiler API in Real-World Scenarios | Jason Bock [Speaker UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=Meeting&iso=20200513T1830&p1=5&ah=1) | Online |
+| [8-Apr-2020](https://www.meetup.com/adelaide-dotnet/events/270152812/)  | Learn Authentication The Hard Way  | Andrew Best [Speaker UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=Meeting&iso=20200408T1830&p1=5&ah=1) | Online |
 | [11-Mar-2020](https://www.meetup.com/Adelaide-dotNET/events/268772046/) | Serverless .NET Core with AWS SAM | Taylor Goodall [Speaker UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=Meeting&iso=20200311T1830&p1=5&ah=1) | GK2-12 <br>(free from 6pm) |
 | [12-Feb-2020](https://www.meetup.com/Adelaide-dotNET/events/267893467/) | Using Stripe to sell products online | Darren Neimke [Speaker UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=Meeting&iso=20200212T1800&p1=5&ah=1) | BH3-11 |
 | Jan 2020 | Christmas break | | |
 | Dec 2019 | Christmas break | | |
 | [13‑Nov‑2019](https://www.meetup.com/Adelaide-dotNET/events/265896189/) | Git tips<br>.NET Core 3 Publishing | Brad Bow<br>David Gardiner | BH3‑11 |
-| [9‑Oct‑2019](https://www.meetup.com/Adelaide-dotNET/events/263709749/) | Pragmatic Performance: When to care about perf, and what to do about it | David Wengier | BH3‑12<br>(free after 5.30pm)
+| [9‑Oct‑2019](https://www.meetup.com/Adelaide-dotNET/events/263709749/) | Pragmatic Performance: When to care about perf, and what to do about it | David Wengier | BH3‑12<br>(free after 5.30pm) |
 | [11‑Sep‑2019](https://www.meetup.com/Adelaide-dotNET/events/264394658/) | Azure Logic App custom connectors | Sam Fernando | BH3‑12<br>(free after 5.30pm) |
 | 14‑Aug‑2019 | Chinafy your apps + Lessons you can steal from China | Adam Cogan | BH3‑12<br>(free after 5.30pm) |
 | 10‑Jul‑2019 | Connect your Desktop Apps with the Microsoft Graph<br>Building a .NET documentation DevOps pipeline | Ming Man Chan<br>Mattias Karlsson | BH3‑11 |
 | 12‑Jun‑2019 | Unity with Cognitive Services | Scott Cabot | BH3‑11 |
-| May 2019 | VS2019 Launch | David Gardiner and Andrew Best  | HH4-08 |
+| [8-May 2019](https://www.meetup.com/adelaide-dotnet/events/258974130/) | VS2019 Launch | David Gardiner and Andrew Best  | HH4-08 |
 | Apr 2019 | Azure DevOps CI + Docker<br> Blazor | Jack Ni<br> Ben Laan | BH3-12 |
 | Mar 2019 | DevSecOps<br> Uno | Jakob Pennington<br> David Oliver | BH3-12 |
 | Feb 2019 | ASP.NET Core + TS + Razor | Dan Harris | BH3-11 |
@@ -82,9 +82,9 @@ Unless otherwise mentioned, meetings are 2nd Wednesday of the month, start at 5.
 | Jul 2018 | Octopus Deploy | Andrew Katsivas | GK2.12 |
 | Jun 2018 | Docker (part 2) | Jack Ni | GK2.12 |
 | May 2018 | F#<br>Blockchain for Mobile | Stephen Hosking<br>Michael  | LB2.17 |
-| Apr 2018 | | Jim & Darren | BH3-11 |
+| Apr 2018 | OWASP Top 10 AND Using Firebase to build software that scales | Jim & Darren | BH3-11 |
 | Mar 2018 | ASP.NET Core / Docker / EF Core | Jack Ni | H6-12 |
-| Feb 2018 | | Peter Griffith & Me | |
+| [14-Feb 2018](https://www.meetup.com/adelaide-dotnet/events/247505479/) | Off-grid Peak PoE Systems AND Migrating to Git and VSTS| Peter Griffith, David Gardiner | |
 | Jan 2018 | Azure Functions | Sam Fernando | |
 | [Dec 2017](https://www.meetup.com/Adelaide-dotNET/events/244245302/) | .NET on FPGAs<br>Cake Build Automation | Zoltán Lehóczky<br>David Gardiner | |
 | Nov 2017 | ReactiveUI | Geoffrey Huntley | |
