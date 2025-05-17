@@ -99,6 +99,13 @@ Unless otherwise mentioned, meetings are 2nd Wednesday of the month, start at 5.
 | Feb 2017 | C# 7 | Jon Skeet | |
 | Jan 2017 | OzCode | Helper | |
 | Jan 2016 | IntelliTest and other unit testing tools | David Gardiner | |
+| [14-Oct-2015](https://www.meetup.com/adelaide-dotnet/events/225527001/) | Microsoft Azure Explained | Paul Usher | Marcellina |
+| [12-Aug-2015](https://www.meetup.com/adelaide-dotnet/events/223592638/) | Microsoft Azure | Scott Hanselman | Microsoft Adelaide |
+| [8-Jul-2015](https://www.meetup.com/adelaide-dotnet/events/223551777/) | WCF OData Services | Jeremy Huppatz | Marcellina |
+| [10-Jun-2015](https://www.meetup.com/adelaide-dotnet/events/222628311/) | 10 unusual tips & tricks for .NET | David Gardiner | Marcellina |
+| [13-May-2015](https://www.meetup.com/adelaide-dotnet/events/221805778/) | Introduction to Git version control | David Rogers | Marcellina |
+| [9-Apr-2015](https://www.meetup.com/adelaide-dotnet/events/221073867/) | ASP.NET 5 and ASP.NET MVC 6 | Jon Galloway | Microsoft Adelaide |
+| [11-Mar-2015](https://www.meetup.com/adelaide-dotnet/events/220859327/) | ORM SQL performance troubleshooting | Rob Farley | Majoran |
 | [Feb 2015](https://www.meetup.com/Adelaide-dotNET/events/220132497/) | WinForms or WPF? - 10 years on | Paul Usher | |
 | [Jan 2015](https://www.meetup.com/Adelaide-dotNET/events/219301838/) | ASP.NET 5 projects, SideWaffle and more | Sayed Hashimi | |
 | [Dec 2014](https://www.meetup.com/Adelaide-dotNET/events/218956925/) | Claims Authentication with MembershipReboot | David Rogers | |
@@ -128,14 +135,18 @@ Unless otherwise mentioned, meetings are 2nd Wednesday of the month, start at 5.
 | Aug 2012 | No meeting | | |
 | Jul 2012 | No meeting | | |
 | Jun 2012 | Real World Lightswitch <br> Programming the Mobile Web with ASP.NET MVC 4 | Jeremy Huppatz<br> Stephen Hosking | |
-| May 2012 | Challenges with Microsoft Infrastructure Applications | Chris Clarkson | |
-| Mar 2012 | IronPython for Silverlight/Windows Phone | Andy Lee | |
-| Feb 2012 | Web page optimisation | Karl Thomas | |
-| Jan 2012 | Start building on Windows 8<br> Skills Framework for the Information Age (ACS) | Jensen Harris (pre-recorded)<br> David Lindley | |
-| Dec 2012 | 'Future of ADNUG' | n/a | |
-| Nov 2012 | No meeting | | |
-| Oct 2012 | OData Protocol and WCF Data Services<br> What’s new in Visual Studio ALM vNext & //Build Conference Recap | Morris Bahrami<br> Anthony Borton | |
-| Sep 2012 | Agile testing<br> Googlish Things you should know | Sharon Picken<br> Peter Cornish | |
-| Aug 2012 | JQuery and ASP.NET<br> Biztalk and the cloud | Simon Holman<br> Bill Chesnut | |
-| Jul 2012 | DDD Adelaide | | |
-| Jun 2012 | Developing for the Windows Azure Platform | Simon Holman | |
+| 9th May 2012 | SQL Server<br>Office 365 for User Groups | Chris Clarkson<br>Peter Griffith | IT Innovation Studio, UniSA City West |
+| 10th Apr 2012 | Pragmatic Software Test Method<br>Scripted is not Scripture | Michael Snook<br>Andrew Dempster | Sebel Playford |
+| 14th Mar 2012 | IronPython for Silverlight / Windows Phone project | Andy Lee | ACS Kent Town |
+| 8th Feb 2012 | Web Page Optimisation | Karl Thomas | ACS Kent Town |
+| 11th Jan 2012 | Start building on Windows 8 – 8 traits of great Metro style apps (prerecorded)<br>SFIA Skills Framework for the Infomation Age | Jensen Harris<br>David Lindley | ACS, Kent Town |
+| 14th Dec 2011 | Pub dinner | | Royal Hotel, Kent town |
+| Nov 2011 | No meeting | | |
+| 12th Oct 2011 | OData Protocol and WCF Data Services<br>What’s new in Visual Studio ALM vNext & //Build Conference Recap | Morris Bahrami<br>Anthony Borton | Level 2, Westpac House |
+| 14th Sep 2011 | Agile testing<br>Googlish Things you should know | Sharon Picken<br>Peter Cornish | Level 2, Westpac House |
+| 10th Aug 2011 | JQuery and ASP.NET<br> Biztalk and the cloud | Simon Holman<br> Bill Chesnut | |
+| 16th Jul 2011 | DDD Adelaide | | HH3-08, UniSA City West |
+| 8th Jun 2011 | Developing for the Windows Azure Platform | Simon Holman | Level 2, Westpac House |
+| 11t-May-2011 | An introduction to web site accessibility | David Sutton | Level 2, Westpac House |
+| Apr 2011 | Datanet – Real time connected apps using WM 6.1 with Next-G<br>Nexus eCare – Finding Smarter ways to deliver Care Services | Stephen Jenkins<br>Frank Whittaker | Level 2, Westpac House |
+| 9-Mar-2011 | An introduction to Visual Studio 2010  F# <br>Dynamic Keyword in C# 4 | Steve Hosking<br>Morris Bahrami | Level 2, Westpac House |
