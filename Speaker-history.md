@@ -9,29 +9,29 @@ Unless otherwise mentioned, meetings are 2nd Wednesday of the month, start at 5.
 | [9-Jul-2025](https://www.meetup.com/Adelaide-dotNET/events/) | .NET + AI + Semantic Kernel | David White | UniSA City West JS1-13 |
 | [14-May-2025](https://www.meetup.com/Adelaide-dotNET/events/) | .NET Aspire | Mitch Denny| UniSA City West JS1-13 |
 | [12-Mar-2025](https://www.meetup.com/adelaide-dotnet/events/306373821) | .NET Development in 2025 + InstallFest! | David Gardiner | UniSA City West JS1-13 |
-| [13-Nov-2024](https://www.meetup.com/Adelaide-dotNET/events/) | SpecFlow | Stephen and Richard | UniSA City West JS1-13 |
+| [13-Nov-2024](https://www.meetup.com/adelaide-dotnet/events/304178406/) | SpecFlow | Stephen and Richard | UniSA City West JS1-13 |
 | [9-Oct-2024](https://www.meetup.com/adelaide-dotnet/events/303619398) | Lightning SecTalks | Rob Bos, Josh Young, Luke Smith [Speaker UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=ADNUG+August+2024&iso=20240814T18&p1=5&ah=1&am=30) | UniSA City West HH4-08 |
 | [11-Sep-2024](https://www.meetup.com/adelaide-dotnet/events/303049329) | 10 tips and tricks for GitHub Actions and Azure DevOps| David Gardiner | UniSA City West JS1-13 |
 | [14-Aug-2024](https://www.meetup.com/adelaide-dotnet/events/302546578/) | The different ways you can join your code together | Calvin Fong | UniSA City West JS1-13 |
 | [10-Jul-2024](https://www.meetup.com/adelaide-dotnet/events/301848922/) | Extending Microsoft Copilot with .NET | Daniel Brown| UniSA City West JS1-13 |
-| [12-Jun-2024](https://www.meetup.com/en-AU/adelaide-dotnet/events/301055529/) | Harnessing the Power of OpenTelemetry: Adding Observability to Any Microservices Environment | Glenn Versweyveld [Speaker UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=ADNUG+June+2024&iso=20240612T18&p1=5&ah=1) | UniSA City West JS1-13 |
+| [12-Jun-2024](https://www.meetup.com/adelaide-dotnet/events/301055529/) | Harnessing the Power of OpenTelemetry: Adding Observability to Any Microservices Environment | Glenn Versweyveld [Speaker UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=ADNUG+June+2024&iso=20240612T18&p1=5&ah=1) | UniSA City West JS1-13 |
 | [8-May-2024](https://www.meetup.com/adelaide-dotnet/events/300491035/) | Building apps for Microsoft Teams | Ben Smit and Matt (Teamgage) | UniSA City West JS1-13 |
-| [10-Apr-2024](https://www.meetup.com/en-AU/adelaide-dotnet/events/300044218/) | Boosting Developer Experience | Sam Fernando | UniSA City West JS3-13A |
+| [10-Apr-2024](https://www.meetup.com/adelaide-dotnet/events/300044218/) | Boosting Developer Experience | Sam Fernando | UniSA City West JS3-13A |
 | [13-Mar-2024](https://www.meetup.com/adelaide-dotnet/events/299606201/) | Connectivity for IoT devices anywhere in the world | Bryn Lewis | UniSA City West JS1-13 |
 | [14-Feb-2024](https://www.meetup.com/adelaide-dotnet/events/298685906/) | .NET 8 Lightning talks | Ryan Rowston,<br>John Merchant,<br> and David Gardiner | UniSA City West JS1-13 |
 | [13-Dec-2023](https://www.meetup.com/adelaide-dotnet/events/296822252/) | Down the Oregon Trail with Functional C# | Simon J. Painter | UniSA City West JS1-13 |
 | 8-Nov-2023 | No meeting due to DDD Adelaide | | |
-| [11-Oct-2023](https://www.meetup.com/Adelaide-dotNET/events/) | Source Generators: Spending hours to automate what takes minutes to write | Scott Cabot | UniSA City West JS1-13 |
-| [13-Sep-2023](https://www.meetup.com/Adelaide-dotNET/events/) | Revolutionizing Online Retail with Blazor | James Chapman-Smith and Donald Urquhart | UniSA City West JS1-13 |
+| [11-Oct-2023](https://www.meetup.com/adelaide-dotnet/events/296270028/) | Source Generators: Spending hours to automate what takes minutes to write | Scott Cabot | UniSA City West JS1-13 |
+| [13-Sep-2023](https://www.meetup.com/adelaide-dotnet/events/295628602/) | Revolutionizing Online Retail with Blazor | James Chapman-Smith and Donald Urquhart | UniSA City West JS1-13 |
 | [9-Aug-2023](https://www.meetup.com/adelaide-dotnet/events/295024024/) | Managing granular authorisation in .NET | Ryan Rowston | UniSA City West JS1-13 |
 | [12-Jul-2023](https://www.meetup.com/adelaide-dotnet/events/294446418/) | ChatGPT Client with Blazor, GraphQL, .NET and Azure OpenAI Service | John Merchant | UniSA City West JS1-13 |
-| [14-Jun-2023](https://www.meetup.com/Adelaide-dotNET/events/) | .NET and AWS | [Derek Bingham](https://www.linkedin.com/in/ACoAAAMVDakBNzhz8lDIqYKUsVathVRpnzOSvgI) | UniSA City West JS1-13 |
+| [14-Jun-2023](https://www.meetup.com/adelaide-dotnet/events/293541913/) | .NET and AWS | [Derek Bingham](https://www.linkedin.com/in/ACoAAAMVDakBNzhz8lDIqYKUsVathVRpnzOSvgI) | UniSA City West JS1-13 |
 | [10-May-2023](https://www.meetup.com/adelaide-dotnet/events/293295381/) | Moving Beyond RESTful: Why gRPC should be your next choice for .NET API services | Andy Li | UniSA City West JS1-13 |
 | [12-Apr-2023](https://www.meetup.com/Adelaide-dotNET/events/292349713) | How does Hot Reload even work | David Wengier | UniSA City West JS3-13A |
-| [8-Mar-2023](https://www.meetup.com/Adelaide-dotNET/events/) | Are we really doing XAML the right way? | Matt Lacey | UniSA City West JS1-13 |
-| [8-Feb-2023](https://www.meetup.com/en-AU/adelaide-dotnet/events/290867786/) | How do I get rid of my ifs | Calvin Hong | UniSA City West JS1-13 |
+| [8-Mar-2023](https://www.meetup.com/adelaide-dotnet/events/291789030/) | Are we really doing XAML the right way? | Matt Lacey | UniSA City West JS1-13 |
+| [8-Feb-2023](https://www.meetup.com/adelaide-dotnet/events/290867786/) | How do I get rid of my ifs | Calvin Hong | UniSA City West JS1-13 |
 | [14-Dec-2022](https://www.meetup.com/Adelaide-dotNET/events/)  | Rescheduled to Feb 2023 | | |
-| [9-Nov-2022](https://www.meetup.com/Adelaide-dotNET/events/)  | Insights into Developing with Blazor | Stephen Nield  | UniSA City West JS1-13 |
+| [9-Nov-2022](https://www.meetup.com/adelaide-dotnet/events/289414799/)  | Insights into Developing with Blazor | Stephen Nield  | UniSA City West JS1-13 |
 | [14-Sep-2022](https://www.meetup.com/adelaide-dotnet/events/288153463/)  | Uno Platform | Nick Randolph | UniSA City West JS1-13 and Online |
 | [10-Aug-2022](https://www.meetup.com/adelaide-dotnet/events/287527133/)  | DAPR | Jasim Schluter and Paramesh Gunasekaran | (Online) |
 | [13-Jul-2022](https://www.meetup.com/Adelaide-dotNET/events/285736667/) | Build After-party| | UniSA City West JS1-13 |
