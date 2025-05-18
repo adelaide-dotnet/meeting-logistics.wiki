@@ -76,7 +76,7 @@ Unless otherwise mentioned, meetings are 2nd Wednesday of the month, start at 5.
 | Feb 2019 | ASP.NET Core + TS + Razor | Dan Harris | BH3-11 |
 | Dec 2018 | VSTS | Anthony Borton | BH3-11 |
 | Nov 2018 | Migrating from AngularJS and ASP.NET MVC3 to Angular6 | Kayes Islam | BH3-11 |
-| Oct 2018 | C# 8 | Jon Skeet | BH3-11 |
+| [Oct 2018](https://www.meetup.com/adelaide-dotnet/events/253371580/) | C# 8 | Jon Skeet | BH3-11 |
 | Sep 2018 | Feature flagging | Sam Fernando | BH3-11 |
 | Aug 2018 | VS Productivity for .NET | David Kean | BH3-11 |
 | Jul 2018 | Octopus Deploy | Andrew Katsivas | GK2.12 |
@@ -97,7 +97,18 @@ Unless otherwise mentioned, meetings are 2nd Wednesday of the month, start at 5.
 | Apr 2017 | IoT<br> 2017 Launch | Jack Ni<br> Paul Usher | |
 | Mar 2017 | Load testing<br> Hololens | Ben Laan<br> Bronwen Zande | |
 | Feb 2017 | C# 7 | Jon Skeet | |
-| Jan 2017 | OzCode | Helper | |
+| [11-Jan-2017](https://www.meetup.com/adelaide-dotnet/events/236581897/) | OzCode | Dror Helper | Marcellina |
+| [14-Dec-2016](https://www.meetup.com/adelaide-dotnet/events/235775147/) | VS 2017 and Connect() Event Highlights | David Gardiner | Marcellina |
+| [9-Nov-2016](https://www.meetup.com/adelaide-dotnet/events/235149197/) | Hang out and talk code | n/a | Marcellina |
+| [12-Oct-2016](https://www.meetup.com/adelaide-dotnet/events/234638412/) | Can you hack it? Unbreakable Data Security (+ Hackathon) | Stav Morris | Marcellina |
+| [14-Sep-2016](https://www.meetup.com/adelaide-dotnet/events/233908316/) | Desktop Development -> File New What Now??? | Paul Usher | Marcellina |
+| [10-Aug=2016](https://www.meetup.com/adelaide-dotnet/events/232881078/) | IoT, Node + Cloud<br>Parallel Programming Design Patterns and Considerations | Jack Ni<br>George Georgiou | Marcellina |
+| [13-Jul-2016](https://www.meetup.com/adelaide-dotnet/events/231005987/) | The latest on .NET and ASP.NET | Scott Hanselmann | Microsoft Adelaide |
+| [8-Jun-2016](https://www.meetup.com/adelaide-dotnet/events/231160074/) | TypeScript : more than just another JS transpiler<br>VS Team Services | Basarat Ali Syed<br>David Gardiner | Marcellina |
+| [9-May-2016](https://www.meetup.com/adelaide-dotnet/events/230453148/) | Build and release applications using VSTS/TFS 2015 Update 2 | Anthony Borton | Marcellina |
+| [13-Apr-2016](https://www.meetup.com/adelaide-dotnet/events/229525766/) | Building a Robot Army<br>Encryption with .NET and SQL 2016 | Dr Tom Tilley<br>Duncan Greaves | Marcellina |
+| [9-Mar-2016](https://www.meetup.com/adelaide-dotnet/events/228863602/) | Octopus Deploy | David Rogers | Marcellina |
+| [10-Feb-2016](https://www.meetup.com/adelaide-dotnet/events/228144620/) | Virtual reality in .NET | Matthew Wilson | Marcellina |
 | Jan 2016 | IntelliTest and other unit testing tools | David Gardiner | |
 | [14-Oct-2015](https://www.meetup.com/adelaide-dotnet/events/225527001/) | Microsoft Azure Explained | Paul Usher | Marcellina |
 | [12-Aug-2015](https://www.meetup.com/adelaide-dotnet/events/223592638/) | Microsoft Azure | Scott Hanselman | Microsoft Adelaide |
