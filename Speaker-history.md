@@ -4,8 +4,8 @@ Unless otherwise mentioned, meetings are 2nd Wednesday of the month, start at 5.
 
 | Date          | Topic | Speaker | Location |
 | ------------: | ----- | ------- | -------- |
-| [12-Nov-2025](https://www.meetup.com/Adelaide-dotNET/events/) | | | UniSA City West JS1-13 |
-| [10-Sep-2025](https://www.meetup.com/Adelaide-dotNET/events/) | | | UniSA City West JS1-13 |
+| [12-Nov-2025](https://www.meetup.com/Adelaide-dotNET/events/) | GitHub Copilot and Vibe coding | Sam Fernando | UniSA City West JS1-13 |
+| [10-Sep-2025](https://www.meetup.com/Adelaide-dotNET/events/) | Data things | Rob Farley and Ryan Rowston | UniSA City West JS1-13 |
 | [9-Jul-2025](https://www.meetup.com/Adelaide-dotNET/events/) | .NET + AI + Semantic Kernel | David White | UniSA City West JS1-13 |
 | [14-May-2025](https://www.meetup.com/Adelaide-dotNET/events/) | .NET Aspire | Mitch Denny| UniSA City West JS1-13 |
 | [12-Mar-2025](https://www.meetup.com/adelaide-dotnet/events/306373821) | .NET Development in 2025 + InstallFest! | David Gardiner | UniSA City West JS1-13 |
