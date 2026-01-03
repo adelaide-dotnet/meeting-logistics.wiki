@@ -1,9 +1,15 @@
-Past and planned speakers.
+## Past and planned speakers.
 
-Unless otherwise mentioned, meetings are 2nd Wednesday of the month, start at 5.30pm [Adelaide time](https://www.timeanddate.com/worldclock/australia/adelaide), with online stream/first speaker starting at 6pm.
+Unless otherwise mentioned, meetings are 2nd Wednesday of the month, start at 5.30pm [Adelaide time](https://www.timeanddate.com/worldclock/australia/adelaide). From 2025 we've shifted to meeting every 2 months.
 
 | Date | Topic | Speaker | Location |
 | ------------: | ----- | ------- | -------- |
+| [9-Dec-2026](https://www.meetup.com/adelaide-dotnet/events/) | | | |
+| [14-Oct-2026](https://www.meetup.com/adelaide-dotnet/events/) | | | |
+| [12-Aug-2026](https://www.meetup.com/adelaide-dotnet/events/) | | | |
+| [10-Jun-2026](https://www.meetup.com/adelaide-dotnet/events/) | | | |
+| [8-Apr-2026](https://www.meetup.com/adelaide-dotnet/events/) | | | |
+| [11-Feb-2026](https://www.meetup.com/adelaide-dotnet/events/) | | | |
 | [12-Nov-2025](https://www.meetup.com/Adelaide-dotNET/events/) | GitHub Copilot and Vibe coding | Sam Fernando | UniSA City West JS1-13 |
 | [10-Sep-2025](https://www.meetup.com/Adelaide-dotNET/events/) | Data things | Rob Farley and Ryan Rowston | UniSA City West JS1-13 |
 | [9-Jul-2025](https://www.meetup.com/Adelaide-dotNET/events/) | .NET + AI + Semantic Kernel | David White | UniSA City West JS1-13 |
