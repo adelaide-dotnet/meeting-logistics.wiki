@@ -8,7 +8,7 @@ Unless otherwise mentioned, meetings are 2nd Wednesday of the month, start at 5.
 | [14-Oct-2026](https://www.meetup.com/adelaide-dotnet/events/) | | | |
 | [12-Aug-2026](https://www.meetup.com/adelaide-dotnet/events/) | | | |
 | [10-Jun-2026](https://www.meetup.com/adelaide-dotnet/events/) | | | |
-| [8-Apr-2026](https://www.meetup.com/adelaide-dotnet/events/) | | | |
+| [8-Apr-2026](https://www.meetup.com/adelaide-dotnet/events/) | Effortless Distributed Systems with Aspire | Jason Taylor | TBC |
 | [11-Feb-2026](https://www.meetup.com/adelaide-dotnet/events/) | | | |
 | [12-Nov-2025](https://www.meetup.com/Adelaide-dotNET/events/) | GitHub Copilot and Vibe coding | Sam Fernando | UniSA City West JS1-13 |
 | [10-Sep-2025](https://www.meetup.com/Adelaide-dotNET/events/) | Data things | Rob Farley and Ryan Rowston | UniSA City West JS1-13 |
