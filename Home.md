@@ -27,14 +27,13 @@ Welcome to the Adelaide .NET User Group meeting logistics wiki
 ### Weeks before
 
 - Posting meeting info to Meetup.com
-  - Create YouTube Live Stream (Or Teams event if speaker is remote)
+  - If live streaming, create YouTube Live Stream (Or Teams event if speaker is remote)
   - Post to HeapsGoodDev Slack #events and #meetup-dotnet channels
   - Post to [Bluesky](https://bsky.app/profile/adnug.bsky.social)
   - Post to [LinkedIn Page](https://www.linkedin.com/company/adelaide-dotnet-user-group)
   - Post to [LinkedIn Group](https://www.linkedin.com/groups/4244204/)
   - Post to [Mastodon](https://dotnet.social/@adnug)
   - Post to [.NET Foundation Virtual events](https://forms.microsoft.com/Pages/ResponsePage.aspx?id=3G8HFsH8FUqxyjLJolWQDu3r3uMrwH1HjiQupxbALB5UODc4UllaTjQ2MzkzMjlRR1RYMjBMMTJHNy4u) (if we have enough notice)
-  - Post to [Microsoft Tech Communities](https://techcommunity.microsoft.com/t5/custom/page/page-id/mtc-event-add?boardId=CommunityEventsList&WT.mc_id=DOP-MVP-5001655)
   - David to create event on Microsoft MVP site.
 - Send out monthly email newsletter (via Meetup site and Mailchimp list)
 - Liaise with Simon to create video promo of speaker
@@ -69,7 +68,7 @@ Welcome to the Adelaide .NET User Group meeting logistics wiki
 
 Time | Action
 -----|-------
-5.30pm | Pizza. Start live stream with 'we start in 30mins slide'
+5.30pm | Subway or Pizza. If streaming, Start live stream with 'we start in 30mins slide'
 6.00pm | Start recording / Welcome, Introduce yourself, What's New, coming events
 6.15pm | Introduce guest speaker. Presentation begins
 7.15pm | Presentation ends, Q&A
