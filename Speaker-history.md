@@ -75,7 +75,7 @@ From 2026 UniSA merged with Uni of Adelaide to become 'Adelaide University'
 | [13‑Nov‑2019](https://www.meetup.com/Adelaide-dotNET/events/265896189/) | Git tips<br>.NET Core 3 Publishing | Brad Bow<br>David Gardiner | BH3‑11 |
 | [9‑Oct‑2019](https://www.meetup.com/Adelaide-dotNET/events/263709749/) | Pragmatic Performance: When to care about perf, and what to do about it | David Wengier | BH3‑12<br>(free after 5.30pm) |
 | [11‑Sep‑2019](https://www.meetup.com/Adelaide-dotNET/events/264394658/) | Azure Logic App custom connectors | Sam Fernando | BH3‑12<br>(free after 5.30pm) |
-| 14‑Aug‑2019 | Chinafy your apps + Lessons you can steal from China | Adam Cogan | BH3‑12<br>(free after 5.30pm) |
+| [14‑Aug‑2019](https://www.meetup.com/adelaide-dotnet/events/262495613/) | Chinafy your apps + Lessons you can steal from China | Adam Cogan | BH3‑12<br>(free after 5.30pm) |
 | 10‑Jul‑2019 | Connect your Desktop Apps with the Microsoft Graph<br>Building a .NET documentation DevOps pipeline | Ming Man Chan<br>Mattias Karlsson | BH3‑11 |
 | 12‑Jun‑2019 | Unity with Cognitive Services | Scott Cabot | BH3‑11 |
 | [8-May 2019](https://www.meetup.com/adelaide-dotnet/events/258974130/) | VS2019 Launch | David Gardiner and Andrew Best | HH4-08 |
