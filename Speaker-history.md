@@ -12,10 +12,10 @@ From 2026 UniSA merged with Uni of Adelaide to become 'Adelaide University'
 | [10-Jun-2026](https://www.meetup.com/adelaide-dotnet/events/314973789/) | Generative AI for Beginners (V2) | John Merchant| Adelaide Uni City West JS1-13 |
 | [8-Apr-2026](https://www.meetup.com/adelaide-dotnet/events/313772236/) | Effortless Distributed Systems with Aspire | Jason Taylor | Adelaide Uni City West JS1-13 |
 | [11-Feb-2026](https://www.meetup.com/adelaide-dotnet/events/313171139) | Our favourite parts of .NET 10| Mark Foreman<br>Ryan Rowston<br>David Gardiner | Minor Works Building Community Centre |
-| [12-Nov-2025](https://www.meetup.com/Adelaide-dotNET/events/) | GitHub Copilot and Vibe coding | Sam Fernando | UniSA City West JS1-13 |
-| [10-Sep-2025](https://www.meetup.com/Adelaide-dotNET/events/) | Data things | Rob Farley and Ryan Rowston | UniSA City West JS1-13 |
-| [9-Jul-2025](https://www.meetup.com/Adelaide-dotNET/events/) | .NET + AI + Semantic Kernel | David White | UniSA City West JS1-13 |
-| [14-May-2025](https://www.meetup.com/Adelaide-dotNET/events/) | .NET Aspire | Mitch Denny | UniSA City West JS1-13 |
+| [12-Nov-2025](https://www.meetup.com/adelaide-dotnet/events/311754054/) | GitHub Copilot and Vibe coding | Sam Fernando | UniSA City West JS1-13 |
+| [10-Sep-2025](https://www.meetup.com/adelaide-dotnet/events/310693213/) | Data things | Rob Farley and Ryan Rowston | UniSA City West JS1-13 |
+| [9-Jul-2025](https://www.meetup.com/adelaide-dotnet/events/308558498/) | .NET + AI + Semantic Kernel | David White | UniSA City West JS1-13 |
+| [14-May-2025](https://www.meetup.com/adelaide-dotnet/events/307329641/) | .NET Aspire | Mitch Denny | UniSA City West JS1-13 |
 | [12-Mar-2025](https://www.meetup.com/adelaide-dotnet/events/306373821) | .NET Development in 2025 + InstallFest! | David Gardiner | UniSA City West JS1-13 |
 | [13-Nov-2024](https://www.meetup.com/adelaide-dotnet/events/304178406/) | SpecFlow | Stephen and Richard | UniSA City West JS1-13 |
 | [9-Oct-2024](https://www.meetup.com/adelaide-dotnet/events/303619398) | Lightning SecTalks | Rob Bos, Josh Young, Luke Smith [Speaker UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=ADNUG+August+2024&iso=20240814T18&p1=5&ah=1&am=30) | UniSA City West HH4-08 |
