@@ -9,8 +9,8 @@ From 2026 UniSA merged with Uni of Adelaide to become 'Adelaide University'
 | [9-Dec-2026](https://www.meetup.com/adelaide-dotnet/events/) | | | Adelaide Uni City West JS1-13 |
 | [14-Oct-2026](https://www.meetup.com/adelaide-dotnet/events/) | | | Adelaide Uni City West JS1-13 |
 | [12-Aug-2026](https://www.meetup.com/adelaide-dotnet/events/) | | | Adelaide Uni City West JS1-13 |
-| [10-Jun-2026](https://www.meetup.com/adelaide-dotnet/events/) | | | Adelaide Uni City West JS1-13 |
-| [8-Apr-2026](https://www.meetup.com/adelaide-dotnet/events/) | Effortless Distributed Systems with Aspire | Jason Taylor | Adelaide Uni City West JS1-13 |
+| [10-Jun-2026](https://www.meetup.com/adelaide-dotnet/events/314973789/) | Generative AI for Beginners (V2) | John Merchant| Adelaide Uni City West JS1-13 |
+| [8-Apr-2026](https://www.meetup.com/adelaide-dotnet/events/313772236/) | Effortless Distributed Systems with Aspire | Jason Taylor | Adelaide Uni City West JS1-13 |
 | [11-Feb-2026](https://www.meetup.com/adelaide-dotnet/events/313171139) | Our favourite parts of .NET 10| Mark Foreman<br>Ryan Rowston<br>David Gardiner | Minor Works Building Community Centre |
 | [12-Nov-2025](https://www.meetup.com/Adelaide-dotNET/events/) | GitHub Copilot and Vibe coding | Sam Fernando | UniSA City West JS1-13 |
 | [10-Sep-2025](https://www.meetup.com/Adelaide-dotNET/events/) | Data things | Rob Farley and Ryan Rowston | UniSA City West JS1-13 |
